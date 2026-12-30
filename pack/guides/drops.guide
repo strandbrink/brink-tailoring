@@ -1,0 +1,708 @@
+guide brink-tailoring/drops
+title Tailoring missing: Drops
+faction Alliance
+category Professions
+kind collectible
+keywords tailoring, recipe, pattern
+levels 1-60
+zone Stormwind City
+
+step Red Linen Robe (25)
+  tip World drop from level 5-15 mobs: check the Auction House. Pickpocket: Defias Bandit in Elwynn Forest. Pickpocket: Al'Aketh Assassin in Zephras Isle. Pickpocket: Corporal Adamore in The Barrens. Fishing in Dun Morogh, Elwynn Forest, Zephras Isle.
+  when !knows 2389
+  learn 2389 "Red Linen Robe"
+
+step Red Linen Vest (35)
+  tip World drop from level 5-15 mobs: check the Auction House. Fishing in Zephras Isle.
+  when !knows 7629
+  learn 7629 "Red Linen Vest"
+
+step Colorful Kilt (70)
+  tip World drop from level 11-25 mobs: check the Auction House.
+  when !knows 12047
+  learn 12047 "Colorful Kilt"
+
+step Filigreed Flame Gown (75)
+  tip Boss drop: Lordaeron Captain in Ruins of Lordaeron. Boss drop: Fel Steed in Shadowfang Keep, Rethilgore in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Sneed in The Deadmines, Rhahk'Zor in The Deadmines, Cookie in The Deadmines, Mr. Smite in The Deadmines. Boss drop: Oggleflint in Ragefire Chasm, Jergosh the Invoker in Ragefire Chasm, Bazzalan in Ragefire Chasm, Taragaman the Hungerer in Ragefire Chasm. Boss drop: Kresh in Wailing Caverns, Lord Cobrahn in Wailing Caverns, Lady Anacondra in Wailing Caverns, Deviate Faerie Dragon in Wailing Caverns.
+  when !knows 1257378
+  learn 1257378 "Filigreed Flame Gown"
+
+step Filigreed Pearly Gown (75)
+  tip Boss drop: Fel Steed in Shadowfang Keep, Rethilgore in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Sneed in The Deadmines, Rhahk'Zor in The Deadmines, Cookie in The Deadmines, Mr. Smite in The Deadmines. Boss drop: Oggleflint in Ragefire Chasm, Jergosh the Invoker in Ragefire Chasm, Bazzalan in Ragefire Chasm, Taragaman the Hungerer in Ragefire Chasm. Boss drop: Kresh in Wailing Caverns, Lord Cobrahn in Wailing Caverns, Lady Anacondra in Wailing Caverns, Deviate Faerie Dragon in Wailing Caverns.
+  when !knows 1257380
+  learn 1257380 "Filigreed Pearly Gown"
+
+step Filigreed Pristine Gown (75)
+  tip Boss drop: Fel Steed in Shadowfang Keep, Rethilgore in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Sneed in The Deadmines, Rhahk'Zor in The Deadmines, Cookie in The Deadmines, Mr. Smite in The Deadmines. Boss drop: Oggleflint in Ragefire Chasm, Jergosh the Invoker in Ragefire Chasm, Bazzalan in Ragefire Chasm, Taragaman the Hungerer in Ragefire Chasm. Boss drop: Kresh in Wailing Caverns, Lord Cobrahn in Wailing Caverns, Lady Anacondra in Wailing Caverns, Deviate Faerie Dragon in Wailing Caverns.
+  when !knows 1257376
+  learn 1257376 "Filigreed Pristine Gown"
+
+step Filigreed Shadow Gown (75)
+  tip Boss drop: Lordaeron Captain in Ruins of Lordaeron. Boss drop: Fel Steed in Shadowfang Keep, Rethilgore in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Sneed in The Deadmines, Rhahk'Zor in The Deadmines, Cookie in The Deadmines, Mr. Smite in The Deadmines. Boss drop: Oggleflint in Ragefire Chasm, Jergosh the Invoker in Ragefire Chasm, Bazzalan in Ragefire Chasm, Taragaman the Hungerer in Ragefire Chasm. Boss drop: Kresh in Wailing Caverns, Lord Cobrahn in Wailing Caverns, Lady Anacondra in Wailing Caverns, Deviate Faerie Dragon in Wailing Caverns.
+  when !knows 1257379
+  learn 1257379 "Filigreed Shadow Gown"
+
+step Filigreed Shining Gown (75)
+  tip Boss drop: Fel Steed in Shadowfang Keep, Rethilgore in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Sneed in The Deadmines, Rhahk'Zor in The Deadmines, Cookie in The Deadmines, Mr. Smite in The Deadmines. Boss drop: Oggleflint in Ragefire Chasm, Jergosh the Invoker in Ragefire Chasm, Bazzalan in Ragefire Chasm, Taragaman the Hungerer in Ragefire Chasm. Boss drop: Kresh in Wailing Caverns, Lord Cobrahn in Wailing Caverns, Lady Anacondra in Wailing Caverns, Deviate Faerie Dragon in Wailing Caverns.
+  when !knows 1257381
+  learn 1257381 "Filigreed Shining Gown"
+
+step Filigreed Silky Gown (75)
+  tip Boss drop: Fel Steed in Shadowfang Keep, Rethilgore in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Sneed in The Deadmines, Rhahk'Zor in The Deadmines, Cookie in The Deadmines, Mr. Smite in The Deadmines. Boss drop: Oggleflint in Ragefire Chasm, Jergosh the Invoker in Ragefire Chasm, Bazzalan in Ragefire Chasm, Taragaman the Hungerer in Ragefire Chasm. Boss drop: Kresh in Wailing Caverns, Lord Cobrahn in Wailing Caverns, Lady Anacondra in Wailing Caverns, Deviate Faerie Dragon in Wailing Caverns.
+  when !knows 1257377
+  learn 1257377 "Filigreed Silky Gown"
+
+step Green Woolen Bag (75)
+  tip World drop from level 6-20 mobs: check the Auction House. Pickpocket: Moonrage Watcher in Silverpine Forest.
+  when !knows 3758
+  learn 3758 "Green Woolen Bag"
+
+step Red Woolen Boots (75)
+  tip World drop from level 6-20 mobs: check the Auction House. Pickpocket: Redridge Basher in Redridge Mountains. Fishing in Ironforge.
+  when !knows 3847
+  learn 3847 "Red Woolen Boots"
+
+step Gray Woolen Robe (80)
+  tip World drop from level 11-25 mobs: check the Auction House.
+  when !knows 2403
+  learn 2403 "Gray Woolen Robe"
+
+step Heavy Woolen Cloak (80)
+  tip World drop from level 7-20 mobs: check the Auction House.
+  when !knows 3844
+  learn 3844 "Heavy Woolen Cloak"
+
+step Reinforced Woolen Shoulders (95)
+  tip World drop from level 10-25 mobs: check the Auction House.
+  when !knows 3849
+  learn 3849 "Reinforced Woolen Shoulders"
+
+step Stylish Blue Shirt (95)
+  tip World drop from level 11-25 mobs: check the Auction House.
+  when !knows 7892
+  learn 7892 "Stylish Blue Shirt"
+
+step Stylish Green Shirt (95)
+  tip World drop from level 12-25 mobs: check the Auction House.
+  when !knows 7893
+  learn 7893 "Stylish Green Shirt"
+
+step Filigreed Flame Leggings (100)
+  tip Boss drop: Deathsworn Captain in Shadowfang Keep, Razorclaw the Butcher in Shadowfang Keep, Baron Silverlaine in Shadowfang Keep, Wolf Master Nandos in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Targorr the Dread in Stockade. Boss drop: Edwin VanCleef in The Deadmines. Boss drop: Mutanus the Devourer in Wailing Caverns, Lord Pythas in Wailing Caverns, Lord Serpentis in Wailing Caverns, Skum in Wailing Caverns. Boss drop: Lady Sarevess in Blackfathom Deeps, Ghamoo-ra in Blackfathom Deeps.
+  when !knows 1257396
+  learn 1257396 "Filigreed Flame Leggings"
+
+step Filigreed Pearly Leggings (100)
+  tip Boss drop: Deathsworn Captain in Shadowfang Keep, Razorclaw the Butcher in Shadowfang Keep, Baron Silverlaine in Shadowfang Keep, Wolf Master Nandos in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Targorr the Dread in Stockade. Boss drop: Edwin VanCleef in The Deadmines. Boss drop: Mutanus the Devourer in Wailing Caverns, Lord Pythas in Wailing Caverns, Lord Serpentis in Wailing Caverns, Skum in Wailing Caverns. Boss drop: Lady Sarevess in Blackfathom Deeps, Ghamoo-ra in Blackfathom Deeps.
+  when !knows 1257398
+  learn 1257398 "Filigreed Pearly Leggings"
+
+step Filigreed Pristine Leggings (100)
+  tip Boss drop: Deathsworn Captain in Shadowfang Keep, Razorclaw the Butcher in Shadowfang Keep, Baron Silverlaine in Shadowfang Keep, Wolf Master Nandos in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Targorr the Dread in Stockade. Boss drop: Edwin VanCleef in The Deadmines. Boss drop: Mutanus the Devourer in Wailing Caverns, Lord Pythas in Wailing Caverns, Lord Serpentis in Wailing Caverns, Skum in Wailing Caverns. Boss drop: Lady Sarevess in Blackfathom Deeps, Ghamoo-ra in Blackfathom Deeps.
+  when !knows 1257394
+  learn 1257394 "Filigreed Pristine Leggings"
+
+step Filigreed Shadow Leggings (100)
+  tip Boss drop: Deathsworn Captain in Shadowfang Keep, Razorclaw the Butcher in Shadowfang Keep, Baron Silverlaine in Shadowfang Keep, Wolf Master Nandos in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Targorr the Dread in Stockade. Boss drop: Edwin VanCleef in The Deadmines. Boss drop: Mutanus the Devourer in Wailing Caverns, Lord Pythas in Wailing Caverns, Lord Serpentis in Wailing Caverns, Skum in Wailing Caverns. Boss drop: Lady Sarevess in Blackfathom Deeps, Ghamoo-ra in Blackfathom Deeps.
+  when !knows 1257397
+  learn 1257397 "Filigreed Shadow Leggings"
+
+step Filigreed Shining Leggings (100)
+  tip Boss drop: Deathsworn Captain in Shadowfang Keep, Razorclaw the Butcher in Shadowfang Keep, Baron Silverlaine in Shadowfang Keep, Wolf Master Nandos in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Targorr the Dread in Stockade. Boss drop: Edwin VanCleef in The Deadmines. Boss drop: Mutanus the Devourer in Wailing Caverns, Lord Pythas in Wailing Caverns, Lord Serpentis in Wailing Caverns, Skum in Wailing Caverns. Boss drop: Lady Sarevess in Blackfathom Deeps, Ghamoo-ra in Blackfathom Deeps.
+  when !knows 1257399
+  learn 1257399 "Filigreed Shining Leggings"
+
+step Filigreed Silky Leggings (100)
+  tip Boss drop: Deathsworn Captain in Shadowfang Keep, Razorclaw the Butcher in Shadowfang Keep, Baron Silverlaine in Shadowfang Keep, Wolf Master Nandos in Shadowfang Keep. Drops from: Shadow Charger in Shadowfang Keep. Boss drop: Targorr the Dread in Stockade. Boss drop: Edwin VanCleef in The Deadmines. Boss drop: Mutanus the Devourer in Wailing Caverns, Lord Pythas in Wailing Caverns, Lord Serpentis in Wailing Caverns, Skum in Wailing Caverns. Boss drop: Lady Sarevess in Blackfathom Deeps, Ghamoo-ra in Blackfathom Deeps.
+  when !knows 1257395
+  learn 1257395 "Filigreed Silky Leggings"
+
+step Phoenix Gloves (100)
+  tip World drop from level 11-25 mobs: check the Auction House.
+  when !knows 3868
+  learn 3868 "Phoenix Gloves"
+
+step Phoenix Pants (100)
+  tip World drop from level 11-25 mobs: check the Auction House. Fishing in Stonetalon Mountains.
+  when !knows 3851
+  learn 3851 "Phoenix Pants"
+
+step Spider Silk Slippers (115)
+  tip World drop from level 15-30 mobs: check the Auction House.
+  when !knows 3856
+  learn 3856 "Spider Silk Slippers"
+
+step Hands of Darkness (120)
+  tip World drop from level 15-30 mobs: check the Auction House.
+  when !knows 8780
+  learn 8780 "Hands of Darkness"
+
+step Filigreed Flame Circlet (125)
+  tip Boss drop: Houndmaster Loksey in Scarlet Monastery, Interrogator Vishas in Scarlet Monastery, Bloodmage Thalnos in Scarlet Monastery, Azshir the Sleepless in Scarlet Monastery. Boss drop: Dextren Ward in Stockade, Kam Deepfury in Stockade, Bazil Thredd in Stockade, Hamhock in Stockade. Boss drop: Overlord Ramtusk in Razorfen Kraul, Charlga Razorflank in Razorfen Kraul, Agathelos the Raging in Razorfen Kraul, Aggem Thorncurse in Razorfen Kraul. Boss drop: Aku'mai in Blackfathom Deeps, Old Serra'kis in Blackfathom Deeps, Twilight Lord Kelris in Blackfathom Deeps, Gelihast in Blackfathom Deeps. Drops from: Baron Aquanis in Blackfathom Deeps. Boss drop: Dark Iron Ambassador in Gnomeregan, Crowd Pummeler 9-60 in Gnomeregan, Electrocutioner 6000 in Gnomeregan, Viscous Fallout in Gnomeregan.
+  when !knows 1257415
+  learn 1257415 "Filigreed Flame Circlet"
+
+step Filigreed Pearly Circlet (125)
+  tip Boss drop: Houndmaster Loksey in Scarlet Monastery, Interrogator Vishas in Scarlet Monastery, Bloodmage Thalnos in Scarlet Monastery, Fallen Champion in Scarlet Monastery. Boss drop: Dextren Ward in Stockade, Kam Deepfury in Stockade, Bazil Thredd in Stockade, Hamhock in Stockade. Boss drop: Overlord Ramtusk in Razorfen Kraul, Charlga Razorflank in Razorfen Kraul, Agathelos the Raging in Razorfen Kraul, Aggem Thorncurse in Razorfen Kraul. Boss drop: Aku'mai in Blackfathom Deeps, Old Serra'kis in Blackfathom Deeps, Twilight Lord Kelris in Blackfathom Deeps, Gelihast in Blackfathom Deeps. Drops from: Baron Aquanis in Blackfathom Deeps. Boss drop: Dark Iron Ambassador in Gnomeregan, Crowd Pummeler 9-60 in Gnomeregan, Electrocutioner 6000 in Gnomeregan, Viscous Fallout in Gnomeregan.
+  when !knows 1257417
+  learn 1257417 "Filigreed Pearly Circlet"
+
+step Filigreed Pristine Circlet (125)
+  tip Boss drop: Houndmaster Loksey in Scarlet Monastery, Interrogator Vishas in Scarlet Monastery, Bloodmage Thalnos in Scarlet Monastery, Fallen Champion in Scarlet Monastery. Boss drop: Dextren Ward in Stockade, Kam Deepfury in Stockade, Bazil Thredd in Stockade, Hamhock in Stockade. Boss drop: Overlord Ramtusk in Razorfen Kraul, Charlga Razorflank in Razorfen Kraul, Agathelos the Raging in Razorfen Kraul, Aggem Thorncurse in Razorfen Kraul. Boss drop: Aku'mai in Blackfathom Deeps, Old Serra'kis in Blackfathom Deeps, Twilight Lord Kelris in Blackfathom Deeps, Gelihast in Blackfathom Deeps. Drops from: Baron Aquanis in Blackfathom Deeps. Boss drop: Dark Iron Ambassador in Gnomeregan, Crowd Pummeler 9-60 in Gnomeregan, Electrocutioner 6000 in Gnomeregan, Viscous Fallout in Gnomeregan.
+  when !knows 1257413
+  learn 1257413 "Filigreed Pristine Circlet"
+
+step Filigreed Shadow Circlet (125)
+  tip Boss drop: Houndmaster Loksey in Scarlet Monastery, Interrogator Vishas in Scarlet Monastery, Bloodmage Thalnos in Scarlet Monastery, Fallen Champion in Scarlet Monastery. Boss drop: Dextren Ward in Stockade, Kam Deepfury in Stockade, Bazil Thredd in Stockade, Hamhock in Stockade. Boss drop: Overlord Ramtusk in Razorfen Kraul, Charlga Razorflank in Razorfen Kraul, Agathelos the Raging in Razorfen Kraul, Aggem Thorncurse in Razorfen Kraul. Boss drop: Aku'mai in Blackfathom Deeps, Old Serra'kis in Blackfathom Deeps, Twilight Lord Kelris in Blackfathom Deeps, Gelihast in Blackfathom Deeps. Drops from: Baron Aquanis in Blackfathom Deeps. Boss drop: Dark Iron Ambassador in Gnomeregan, Crowd Pummeler 9-60 in Gnomeregan, Electrocutioner 6000 in Gnomeregan, Viscous Fallout in Gnomeregan.
+  when !knows 1257416
+  learn 1257416 "Filigreed Shadow Circlet"
+
+step Filigreed Shining Circlet (125)
+  tip Boss drop: Houndmaster Loksey in Scarlet Monastery, Interrogator Vishas in Scarlet Monastery, Bloodmage Thalnos in Scarlet Monastery, Fallen Champion in Scarlet Monastery. Boss drop: Dextren Ward in Stockade, Kam Deepfury in Stockade, Bazil Thredd in Stockade, Hamhock in Stockade. Boss drop: Overlord Ramtusk in Razorfen Kraul, Charlga Razorflank in Razorfen Kraul, Agathelos the Raging in Razorfen Kraul, Aggem Thorncurse in Razorfen Kraul. Boss drop: Aku'mai in Blackfathom Deeps, Old Serra'kis in Blackfathom Deeps, Twilight Lord Kelris in Blackfathom Deeps, Gelihast in Blackfathom Deeps. Drops from: Baron Aquanis in Blackfathom Deeps. Boss drop: Crowd Pummeler 9-60 in Gnomeregan, Electrocutioner 6000 in Gnomeregan, Viscous Fallout in Gnomeregan, Grubbis in Gnomeregan.
+  when !knows 1257418
+  learn 1257418 "Filigreed Shining Circlet"
+
+step Filigreed Silky Circlet (125)
+  tip Boss drop: Houndmaster Loksey in Scarlet Monastery, Interrogator Vishas in Scarlet Monastery, Bloodmage Thalnos in Scarlet Monastery, Fallen Champion in Scarlet Monastery. Boss drop: Dextren Ward in Stockade, Kam Deepfury in Stockade, Bazil Thredd in Stockade, Hamhock in Stockade. Boss drop: Overlord Ramtusk in Razorfen Kraul, Charlga Razorflank in Razorfen Kraul, Agathelos the Raging in Razorfen Kraul, Aggem Thorncurse in Razorfen Kraul. Boss drop: Aku'mai in Blackfathom Deeps, Old Serra'kis in Blackfathom Deeps, Twilight Lord Kelris in Blackfathom Deeps, Gelihast in Blackfathom Deeps. Drops from: Baron Aquanis in Blackfathom Deeps. Boss drop: Dark Iron Ambassador in Gnomeregan, Crowd Pummeler 9-60 in Gnomeregan, Electrocutioner 6000 in Gnomeregan, Viscous Fallout in Gnomeregan.
+  when !knows 1257414
+  learn 1257414 "Filigreed Silky Circlet"
+
+step Robes of Arcana (125)
+  tip Drops from: Defias Enchanter in Duskwood, Dark Strand Voidcaller in Darkshore.
+  when !knows 6692
+  learn 6692 "Robes of Arcana"
+
+step Truefaith Gloves (125)
+  tip World drop from level 15-35 mobs: check the Auction House. Boss drop: Hydrospawn.
+  when !knows 8782
+  learn 8782 "Truefaith Gloves"
+
+step Green Silk Armor (130)
+  tip World drop from level 20-35 mobs: check the Auction House.
+  when !knows 8784
+  learn 8784 "Green Silk Armor"
+
+step Shadow Hood (135)
+  tip World drop from level 25-39 mobs: check the Auction House.
+  when !knows 3858
+  learn 3858 "Shadow Hood"
+
+step Boots of the Enchanter (140)
+  tip World drop from level 20-35 mobs: check the Auction House.
+  when !knows 3860
+  learn 3860 "Boots of the Enchanter"
+
+step Earthen Leggings (140)
+  tip Drops from: Gravelsnout Surveyor in Thousand Needles.
+  when !knows 1257425
+  learn 1257425 "Earthen Leggings"
+
+step Green Silk Pack (140)
+  tip World drop from level 20-35 mobs: check the Auction House.
+  when !knows 6693
+  learn 6693 "Green Silk Pack"
+
+step Spinning Wheel (140)
+  tip Boss drop: Unstable Sentinel in City of Dalaran.
+  when !knows 1263032
+  learn 1263032 "Spinning Wheel"
+
+step Earthen Silk Slippers (145)
+  tip Drops from: Witherbark Troll in Arathi Highlands.
+  when !knows 1257432
+  learn 1257432 "Earthen Silk Slippers"
+
+step Spider Belt (145)
+  tip World drop from level 25-39 mobs: check the Auction House.
+  when !knows 3863
+  learn 3863 "Spider Belt"
+
+step Black Silk Pack (150)
+  tip Drops from: Syndicate Spy in Alterac Mountains, Shadowy Assassin in Hillsbrad Foothills, Theramore Infiltrator in Dustwallow Marsh.
+  when !knows 6695
+  learn 6695 "Black Silk Pack"
+
+step Earthen Silk Hood (150)
+  tip Drops from: Slitherblade Sea Witch in Desolace.
+  when !knows 1257433
+  learn 1257433 "Earthen Silk Hood"
+
+step Rich Purple Silk Shirt (150)
+  tip World drop from level 28-44 mobs: check the Auction House.
+  when !knows 3872
+  learn 3872 "Rich Purple Silk Shirt"
+
+step Azure Shoulders (155)
+  tip World drop from level 25-39 mobs: check the Auction House. Fishing in Desolace.
+  when !knows 8795
+  learn 8795 "Azure Shoulders"
+
+step Crimson Silk Shoulders (155)
+  tip World drop from level 25-40 mobs: check the Auction House.
+  when !knows 8793
+  learn 8793 "Crimson Silk Shoulders"
+
+step Green Holiday Shirt (155)
+  tip Found in: Smokywood Pastures Special Gift.
+  when !knows 21945
+  learn 21945 "Green Holiday Shirt"
+
+step Earthen Silk Belt (160)
+  tip World drop from level 25-39 mobs: check the Auction House.
+  when !knows 8797
+  learn 8797 "Earthen Silk Belt"
+
+step Earthen Silk Gloves (160)
+  tip Drops from: Bloodscalp Mystic in Stranglethorn Vale.
+  when !knows 1257434
+  learn 1257434 "Earthen Silk Gloves"
+
+step Earthen Silk Cuffs (165)
+  tip Drops from: Mirefin Murloc in Dustwallow Marsh.
+  when !knows 1257435
+  learn 1257435 "Earthen Silk Cuffs"
+
+step Gilded Handwraps (165)
+  tip Drops from: Saltscale Oracle in Stranglethorn Vale.
+  when !knows 1257436
+  learn 1257436 "Gilded Handwraps"
+
+step Star Belt (165)
+  tip World drop from level 27-45 mobs: check the Auction House.
+  when !knows 3864
+  learn 3864 "Star Belt"
+
+step Earthen Silk Shoulders (170)
+  tip Drops from: Dustbelcher Mystic in Badlands.
+  when !knows 1257442
+  learn 1257442 "Earthen Silk Shoulders"
+
+step Red Mageweave Pants (180)
+  tip World drop from level 30-45 mobs: check the Auction House.
+  when !knows 12060
+  learn 12060 "Red Mageweave Pants"
+
+step Red Mageweave Vest (180)
+  tip World drop from level 30-45 mobs: check the Auction House.
+  when !knows 12056
+  learn 12056 "Red Mageweave Vest"
+
+step White Bandit Mask (180)
+  tip World drop from level 31-45 mobs: check the Auction House.
+  when !knows 12059
+  learn 12059 "White Bandit Mask"
+
+step Black Cord (190)
+  tip Boss drop: Ragglesnout in Razorfen Downs, Tuten'kash in Razorfen Downs, Plaguemaw the Rotting in Razorfen Downs, Mordresh Fire Eye in Razorfen Downs. Boss drop: Herod in Scarlet Monastery, Scarlet Commander Mograine in Scarlet Monastery, High Inquisitor Whitemane in Scarlet Monastery, High Inquisitor Fairbanks in Scarlet Monastery. Boss drop: Theka the Martyr in Zul'Farrak, Nekrum Gutchewer in Zul'Farrak, Sandarr Dunereaver in Zul'Farrak, Zerillis in Zul'Farrak. Drops from: Sergeant Bly in Zul'Farrak. Boss drop: Grimlok in Uldaman, Baelog in Uldaman, Eric "The Swift" in Uldaman, Revelosh in Uldaman.
+  when !knows 1257447
+  learn 1257447 "Black Cord"
+
+step Fiery Cord (190)
+  tip Boss drop: Ragglesnout in Razorfen Downs, Tuten'kash in Razorfen Downs, Plaguemaw the Rotting in Razorfen Downs, Mordresh Fire Eye in Razorfen Downs. Boss drop: Herod in Scarlet Monastery, Scarlet Commander Mograine in Scarlet Monastery, High Inquisitor Whitemane in Scarlet Monastery, High Inquisitor Fairbanks in Scarlet Monastery. Boss drop: Theka the Martyr in Zul'Farrak, Nekrum Gutchewer in Zul'Farrak, Dustwraith in Zul'Farrak, Zerillis in Zul'Farrak. Drops from: Sergeant Bly in Zul'Farrak. Boss drop: Grimlok in Uldaman, Baelog in Uldaman, Eric "The Swift" in Uldaman, Revelosh in Uldaman.
+  when !knows 1257446
+  learn 1257446 "Fiery Cord"
+
+step Frothing Cord (190)
+  tip Boss drop: Ragglesnout in Razorfen Downs, Tuten'kash in Razorfen Downs, Plaguemaw the Rotting in Razorfen Downs, Mordresh Fire Eye in Razorfen Downs. Boss drop: Herod in Scarlet Monastery, Scarlet Commander Mograine in Scarlet Monastery, High Inquisitor Whitemane in Scarlet Monastery, High Inquisitor Fairbanks in Scarlet Monastery. Boss drop: Theka the Martyr in Zul'Farrak, Nekrum Gutchewer in Zul'Farrak, Sandarr Dunereaver in Zul'Farrak, Dustwraith in Zul'Farrak. Drops from: Sergeant Bly in Zul'Farrak. Boss drop: Grimlok in Uldaman, Baelog in Uldaman, Eric "The Swift" in Uldaman, Revelosh in Uldaman.
+  when !knows 1257445
+  learn 1257445 "Frothing Cord"
+
+step Gilded Cord (190)
+  tip Boss drop: Ragglesnout in Razorfen Downs, Tuten'kash in Razorfen Downs, Plaguemaw the Rotting in Razorfen Downs, Mordresh Fire Eye in Razorfen Downs. Boss drop: Herod in Scarlet Monastery, Scarlet Commander Mograine in Scarlet Monastery, High Inquisitor Whitemane in Scarlet Monastery, High Inquisitor Fairbanks in Scarlet Monastery. Boss drop: Theka the Martyr in Zul'Farrak, Nekrum Gutchewer in Zul'Farrak, Dustwraith in Zul'Farrak, Zerillis in Zul'Farrak. Drops from: Sergeant Bly in Zul'Farrak. Boss drop: Grimlok in Uldaman, Baelog in Uldaman, Eric "The Swift" in Uldaman, Revelosh in Uldaman.
+  when !knows 1257444
+  learn 1257444 "Gilded Cord"
+
+step Golden Cord (190)
+  tip Boss drop: Ragglesnout in Razorfen Downs, Tuten'kash in Razorfen Downs, Plaguemaw the Rotting in Razorfen Downs, Mordresh Fire Eye in Razorfen Downs. Boss drop: Herod in Scarlet Monastery, Scarlet Commander Mograine in Scarlet Monastery, High Inquisitor Whitemane in Scarlet Monastery, High Inquisitor Fairbanks in Scarlet Monastery. Boss drop: Nekrum Gutchewer in Zul'Farrak, Sandarr Dunereaver in Zul'Farrak, Dustwraith in Zul'Farrak, Zerillis in Zul'Farrak. Drops from: Sergeant Bly in Zul'Farrak. Boss drop: Grimlok in Uldaman, Baelog in Uldaman, Eric "The Swift" in Uldaman, Revelosh in Uldaman.
+  when !knows 1257448
+  learn 1257448 "Golden Cord"
+
+step Radiant Cord (190)
+  tip Boss drop: Ragglesnout in Razorfen Downs, Tuten'kash in Razorfen Downs, Plaguemaw the Rotting in Razorfen Downs, Mordresh Fire Eye in Razorfen Downs. Boss drop: Herod in Scarlet Monastery, Scarlet Commander Mograine in Scarlet Monastery, High Inquisitor Whitemane in Scarlet Monastery, High Inquisitor Fairbanks in Scarlet Monastery. Boss drop: Theka the Martyr in Zul'Farrak, Nekrum Gutchewer in Zul'Farrak, Sandarr Dunereaver in Zul'Farrak, Dustwraith in Zul'Farrak. Drops from: Sergeant Bly in Zul'Farrak. Boss drop: Grimlok in Uldaman, Baelog in Uldaman, Eric "The Swift" in Uldaman, Revelosh in Uldaman.
+  when !knows 1257449
+  learn 1257449 "Radiant Cord"
+
+step Red Mageweave Gloves (190)
+  tip World drop from level 30-45 mobs: check the Auction House.
+  when !knows 12066
+  learn 12066 "Red Mageweave Gloves"
+
+step Red Mageweave Shoulders (195)
+  tip World drop from level 35-49 mobs: check the Auction House. Fishing in Feralas.
+  when !knows 12078
+  learn 12078 "Red Mageweave Shoulders"
+
+step Red Mageweave Headband (200)
+  tip World drop from level 35-50 mobs: check the Auction House.
+  when !knows 12084
+  learn 12084 "Red Mageweave Headband"
+
+step Frostweave Robe (210)
+  tip World drop from level 40-55 mobs: check the Auction House.
+  when !knows 18404
+  learn 18404 "Frostweave Robe"
+
+step Frostweave Tunic (210)
+  tip World drop from level 41-55 mobs: check the Auction House.
+  when !knows 18403
+  learn 18403 "Frostweave Tunic"
+
+step Cindercloth Vest (215)
+  tip Drops from: Twilight Fire Guard in Searing Gorge.
+  when !knows 18408
+  learn 18408 "Cindercloth Vest"
+
+step Earthenweave Cord (215)
+  tip Drops from: Vilebranch Soothsayer in The Hinterlands.
+  when !knows 1257464
+  learn 1257464 "Earthenweave Cord"
+
+step Earthenweave Gloves (215)
+  tip Drops from: Inferno Elemental in Searing Gorge.
+  when !knows 1257463
+  learn 1257463 "Earthenweave Gloves"
+
+step Frostweave Gloves (215)
+  tip World drop from level 39-55 mobs: check the Auction House.
+  when !knows 18411
+  learn 18411 "Frostweave Gloves"
+
+step Ghostweave Cord (215)
+  tip Drops from: Haldarr Trickster in Azshara.
+  when !knows 1257462
+  learn 1257462 "Ghostweave Cord"
+
+step Runecloth Tunic (215)
+  tip World drop from level 40-55 mobs: check the Auction House. Fishing in Deadwind Pass.
+  when !knows 18407
+  learn 18407 "Runecloth Tunic"
+
+step Ghostweave Belt (220)
+  tip Drops from: Lingering Highborne in Azshara.
+  when !knows 18410
+  learn 18410 "Ghostweave Belt"
+
+step Brightcloth Gloves (225)
+  tip World drop from level 40-55 mobs: check the Auction House.
+  when !knows 18415
+  learn 18415 "Brightcloth Gloves"
+
+step Brightcloth Robe (225)
+  tip World drop from level 40-55 mobs: check the Auction House.
+  when !knows 18414
+  learn 18414 "Brightcloth Robe"
+
+step Cindercloth Gloves (225)
+  tip Drops from: Twilight Fire Guard in Searing Gorge.
+  when !knows 18412
+  learn 18412 "Cindercloth Gloves"
+
+step Earthenweave Boots (225)
+  tip Drops from: Elder Rage Scar in Feralas.
+  when !knows 1257472
+  learn 1257472 "Earthenweave Boots"
+
+step Ghostweave Gloves (225)
+  tip Drops from: Lingering Highborne in Azshara, Unseen Servant in Eastern Plaguelands.
+  when !knows 18413
+  learn 18413 "Ghostweave Gloves"
+
+step Ghostweave Vest (225)
+  tip Drops from: Unseen Servant in Eastern Plaguelands.
+  when !knows 18416
+  learn 18416 "Ghostweave Vest"
+
+step Brightcloth Cloak (230)
+  tip World drop from level 40-55 mobs: check the Auction House.
+  when !knows 18420
+  learn 18420 "Brightcloth Cloak"
+
+step Cindercloth Cloak (230)
+  tip Drops from: Thaurissan Firewalker in Burning Steppes.
+  when !knows 18418
+  learn 18418 "Cindercloth Cloak"
+
+step Wizardweave Leggings (230)
+  tip Drops from: Dark Summoner in Eastern Plaguelands.
+  when !knows 18421
+  learn 18421 "Wizardweave Leggings"
+
+step Black Gloves (235)
+  tip Boss drop: Shade of Eranikus in Temple of Atal'Hakkar, Jammal'an the Prophet in Temple of Atal'Hakkar, Hukku in Temple of Atal'Hakkar, Morphaz in Temple of Atal'Hakkar. Drops from: Shade of Hakkar in Temple of Atal'Hakkar. Boss drop: Chief Ukorz Sandscalp in Zul'Farrak, Witch Doctor Zum'rah in Zul'Farrak, Gahz'rilla in Zul'Farrak, Shadowpriest Sezz'ziz in Zul'Farrak. Boss drop: High Interrogator Gerstahn, Pyromancer Loregrain, Lord Roccor, Fineous Darkvire. Boss drop: Princess Theradras in Maraudon, Landslide in Maraudon, Celebras the Cursed in Maraudon, Lord Vyletongue in Maraudon. Boss drop: Archaedas in Uldaman.
+  when !knows 1257476
+  learn 1257476 "Black Gloves"
+
+step Cindercloth Pants (235)
+  tip Drops from: Thaurissan Firewalker in Burning Steppes.
+  when !knows 18434
+  learn 18434 "Cindercloth Pants"
+
+step Fiery Gloves (235)
+  tip Boss drop: Shade of Eranikus in Temple of Atal'Hakkar, Jammal'an the Prophet in Temple of Atal'Hakkar, Hukku in Temple of Atal'Hakkar, Morphaz in Temple of Atal'Hakkar. Drops from: Shade of Hakkar in Temple of Atal'Hakkar. Boss drop: Chief Ukorz Sandscalp in Zul'Farrak, Witch Doctor Zum'rah in Zul'Farrak, Theka the Martyr in Zul'Farrak, Gahz'rilla in Zul'Farrak. Boss drop: High Interrogator Gerstahn, Pyromancer Loregrain, Lord Roccor, Fineous Darkvire. Boss drop: Princess Theradras in Maraudon, Landslide in Maraudon, Celebras the Cursed in Maraudon, Lord Vyletongue in Maraudon. Boss drop: Archaedas in Uldaman.
+  when !knows 1257475
+  learn 1257475 "Fiery Gloves"
+
+step Frostweave Pants (235)
+  tip World drop from level 45-59 mobs: check the Auction House.
+  when !knows 18424
+  learn 18424 "Frostweave Pants"
+
+step Frothing Gloves (235)
+  tip Boss drop: Shade of Eranikus in Temple of Atal'Hakkar, Jammal'an the Prophet in Temple of Atal'Hakkar, Hukku in Temple of Atal'Hakkar, Morphaz in Temple of Atal'Hakkar. Drops from: Shade of Hakkar in Temple of Atal'Hakkar. Boss drop: Chief Ukorz Sandscalp in Zul'Farrak, Witch Doctor Zum'rah in Zul'Farrak, Theka the Martyr in Zul'Farrak, Gahz'rilla in Zul'Farrak. Boss drop: High Interrogator Gerstahn, Pyromancer Loregrain, Lord Roccor, Fineous Darkvire. Boss drop: Princess Theradras in Maraudon, Landslide in Maraudon, Celebras the Cursed in Maraudon, Lord Vyletongue in Maraudon. Boss drop: Archaedas in Uldaman.
+  when !knows 1257474
+  learn 1257474 "Frothing Gloves"
+
+step Gilded Gloves (235)
+  tip Boss drop: Shade of Eranikus in Temple of Atal'Hakkar, Jammal'an the Prophet in Temple of Atal'Hakkar, Hukku in Temple of Atal'Hakkar, Morphaz in Temple of Atal'Hakkar. Drops from: Shade of Hakkar in Temple of Atal'Hakkar. Boss drop: Chief Ukorz Sandscalp in Zul'Farrak, Witch Doctor Zum'rah in Zul'Farrak, Theka the Martyr in Zul'Farrak, Gahz'rilla in Zul'Farrak. Boss drop: High Interrogator Gerstahn, Pyromancer Loregrain, Lord Roccor, Fineous Darkvire. Boss drop: Princess Theradras in Maraudon, Landslide in Maraudon, Celebras the Cursed in Maraudon, Lord Vyletongue in Maraudon. Boss drop: Archaedas in Uldaman.
+  when !knows 1257473
+  learn 1257473 "Gilded Gloves"
+
+step Golden Gloves (235)
+  tip Boss drop: Shade of Eranikus in Temple of Atal'Hakkar, Jammal'an the Prophet in Temple of Atal'Hakkar, Hukku in Temple of Atal'Hakkar, Morphaz in Temple of Atal'Hakkar. Drops from: Shade of Hakkar in Temple of Atal'Hakkar. Boss drop: Chief Ukorz Sandscalp in Zul'Farrak, Witch Doctor Zum'rah in Zul'Farrak, Theka the Martyr in Zul'Farrak, Gahz'rilla in Zul'Farrak. Boss drop: High Interrogator Gerstahn, Pyromancer Loregrain, Lord Roccor, Fineous Darkvire. Boss drop: Princess Theradras in Maraudon, Landslide in Maraudon, Celebras the Cursed in Maraudon, Lord Vyletongue in Maraudon. Boss drop: Archaedas in Uldaman.
+  when !knows 1257477
+  learn 1257477 "Golden Gloves"
+
+step Radiant Gloves (235)
+  tip Boss drop: Shade of Eranikus in Temple of Atal'Hakkar, Jammal'an the Prophet in Temple of Atal'Hakkar, Hukku in Temple of Atal'Hakkar, Morphaz in Temple of Atal'Hakkar. Drops from: Shade of Hakkar in Temple of Atal'Hakkar. Boss drop: Chief Ukorz Sandscalp in Zul'Farrak, Witch Doctor Zum'rah in Zul'Farrak, Theka the Martyr in Zul'Farrak, Gahz'rilla in Zul'Farrak. Boss drop: High Interrogator Gerstahn, Pyromancer Loregrain, Lord Roccor, Fineous Darkvire. Boss drop: Princess Theradras in Maraudon, Landslide in Maraudon, Celebras the Cursed in Maraudon, Lord Vyletongue in Maraudon. Boss drop: Archaedas in Uldaman.
+  when !knows 1257478
+  learn 1257478 "Radiant Gloves"
+
+step Earthenweave Mantle (240)
+  tip Drops from: Skeletal Terror in Western Plaguelands.
+  when !knows 1257485
+  learn 1257485 "Earthenweave Mantle"
+
+step Felcloth Boots (240)
+  tip World drop from level 44-59 mobs: check the Auction House.
+  when !knows 18437
+  learn 18437 "Felcloth Boots"
+
+step Runecloth Pants (240)
+  tip World drop from level 46-59 mobs: check the Auction House.
+  when !knows 18438
+  learn 18438 "Runecloth Pants"
+
+step Brightcloth Pants (245)
+  tip World drop from level 48-61 mobs: check the Auction House.
+  when !knows 18439
+  learn 18439 "Brightcloth Pants"
+
+step Earthenweave Leggings (245)
+  tip Drops from: Irontree Stomper in Felwood.
+  when !knows 1257488
+  learn 1257488 "Earthenweave Leggings"
+
+step Felcloth Hood (245)
+  tip World drop from level 46-61 mobs: check the Auction House.
+  when !knows 18442
+  learn 18442 "Felcloth Hood"
+
+step Ghostweave Pants (245)
+  tip Drops from: Spectral Citizen in Stratholme.
+  when !knows 18441
+  learn 18441 "Ghostweave Pants"
+
+step Mooncloth Leggings (245)
+  tip World drop from level 49-60 mobs: check the Auction House.
+  when !knows 18440
+  learn 18440 "Mooncloth Leggings"
+
+step Robe of Winter Night (245)
+  tip Drops from: Cobalt Mageweaver in Winterspring.
+  when !knows 18436
+  learn 18436 "Robe of Winter Night"
+
+step Earthenweave Vest (250)
+  tip Drops from: Suffering Highborne in Winterspring.
+  when !knows 1257486
+  learn 1257486 "Earthenweave Vest"
+
+step Ghostweave Mantle (250)
+  tip Drops from: Dreadmaul Warlock in Blasted Lands.
+  when !knows 1257489
+  learn 1257489 "Ghostweave Mantle"
+
+step Runecloth Headband (250)
+  tip World drop from level 45-60 mobs: check the Auction House.
+  when !knows 18444
+  learn 18444 "Runecloth Headband"
+
+step Big Bag of Enchantment (255)
+  tip Boss drop: Magister Kalendris.
+  when !knows 27660
+  learn 27660 "Big Bag of Enchantment"
+
+step Earthenweave Cuffs (255)
+  tip Drops from: Tortured Druid in Silithus.
+  when !knows 1257491
+  learn 1257491 "Earthenweave Cuffs"
+
+step Ghostweave Boots (255)
+  tip Drops from: Plague Ravager in Eastern Plaguelands.
+  when !knows 1257490
+  learn 1257490 "Ghostweave Boots"
+
+step Mooncloth Bag (255)
+  tip World drop from level 44-60 mobs: check the Auction House.
+  when !knows 18445
+  learn 18445 "Mooncloth Bag"
+
+step Wizardweave Robe (255)
+  tip Drops from: Dark Caster in Eastern Plaguelands.
+  when !knows 18446
+  learn 18446 "Wizardweave Robe"
+
+step Earthenweave Crown (260)
+  tip Drops from: Searing Ghoul in Western Plaguelands.
+  when !knows 1257494
+  learn 1257494 "Earthenweave Crown"
+
+step Felcloth Robe (260)
+  tip World drop from level 51-62 mobs: check the Auction House.
+  when !knows 18451
+  learn 18451 "Felcloth Robe"
+
+step Ghostweave Hood (260)
+  tip Drops from: Withered Protector in Felwood.
+  when !knows 1257493
+  learn 1257493 "Ghostweave Hood"
+
+step Runecloth Shoulders (260)
+  tip World drop from level 50-60 mobs: check the Auction House. Boss drop: Gyth in Blackrock Spire. Boss drop: Warchief Rend Blackhand in Blackrock Spire.
+  when !knows 18449
+  learn 18449 "Runecloth Shoulders"
+
+step Wizardweave Turban (260)
+  tip Drops from: Dark Caster in Eastern Plaguelands.
+  when !knows 18450
+  learn 18450 "Wizardweave Turban"
+
+step Felcloth Shoulders (265)
+  tip World drop from level 50-61 mobs: check the Auction House.
+  when !knows 18453
+  learn 18453 "Felcloth Shoulders"
+
+step Mooncloth Vest (270)
+  tip World drop from level 51-60 mobs: check the Auction House.
+  when !knows 18447
+  learn 18447 "Mooncloth Vest"
+
+step Cloak of Fire (275)
+  tip Drops from: Overmaster Pyron in Searing Gorge.
+  when !knows 18422
+  learn 18422 "Cloak of Fire"
+
+step Mooncloth Shoulders (275)
+  tip World drop from level 49-60 mobs: check the Auction House.
+  when !knows 18448
+  learn 18448 "Mooncloth Shoulders"
+
+step Cloak of Warding (280)
+  tip Drops from: Gordok Warlock, Gordok Reaver. Found in: Knot Thimblejack's Cache in Dire Maul.
+  when !knows 22870
+  learn 22870 "Cloak of Warding"
+
+step Felcloth Gloves (280)
+  tip Drops from: Gordok Reaver. Found in: Knot Thimblejack's Cache in Dire Maul.
+  when !knows 22867
+  learn 22867 "Felcloth Gloves"
+
+step Inferno Gloves (280)
+  tip Drops from: Gordok Warlock, Gordok Reaver. Found in: Knot Thimblejack's Cache in Dire Maul.
+  when !knows 22868
+  learn 22868 "Inferno Gloves"
+
+step Mooncloth Circlet (280)
+  tip Drops from: Bloodaxe Warmonger in Blackrock Spire, Rage Talon Dragon Guard in Blackrock Spire. Drops from: Skeletal Guardian in Stratholme.
+  when !knows 18452
+  learn 18452 "Mooncloth Circlet"
+
+step Mooncloth Gloves (280)
+  tip Drops from: Gordok Bushwacker. Found in: Knot Thimblejack's Cache in Dire Maul.
+  when !knows 22869
+  learn 22869 "Mooncloth Gloves"
+
+step Runed Stygian Belt (285)
+  tip Found in: Decoded True Believer Clippings.
+  when !knows 24902
+  learn 24902 "Runed Stygian Belt"
+
+step Runed Stygian Boots (285)
+  tip Found in: Decoded True Believer Clippings.
+  when !knows 24903
+  learn 24903 "Runed Stygian Boots"
+
+step Runed Stygian Leggings (285)
+  tip Drops from: Twilight Geolord in Silithus. Found in: Decoded True Believer Clippings.
+  when !knows 24901
+  learn 24901 "Runed Stygian Leggings"
+
+step Belt of the Archmage (295)
+  tip Drops from: Gordok Warlock, Gordok Reaver. Found in: Knot Thimblejack's Cache in Dire Maul.
+  when !knows 22866
+  learn 22866 "Belt of the Archmage"
+
+step Gloves of Spell Mastery (295)
+  tip Drops from: Blackhand Veteran in Blackrock Spire, Blackhand Elite in Blackrock Spire. Drops from: Scholomance Acolyte in Scholomance. Drops from: Ghoul Ravener in Stratholme.
+  when !knows 18454
+  learn 18454 "Gloves of Spell Mastery"
+
+step Robe of the Archmage (295)
+  tip Drops from: Firebrand Pyromancer in Blackrock Spire.
+  when !knows 18457
+  learn 18457 "Robe of the Archmage"
+
+step Robe of the Void (295)
+  tip Boss drop: Darkmaster Gandling in Scholomance.
+  when !knows 18458
+  learn 18458 "Robe of the Void"
+
+step Truefaith Vestments (295)
+  tip Drops from: Grand Crusader Dathrohan in Stratholme.
+  when !knows 18456
+  learn 18456 "Truefaith Vestments"
+
+step Bottomless Bag (300)
+  tip Drops from: Smolderthorn Axe Thrower in Blackrock Spire, Bloodaxe Evoker in Blackrock Spire. Drops from: Scholomance Adept in Scholomance. Drops from: Skeletal Guardian in Stratholme, Ghoul Ravener in Stratholme.
+  when !knows 18455
+  learn 18455 "Bottomless Bag"
+
+step Bottomless Reagent Bag (300)
+  tip Drops from: Venom Belcher in Stratholme.
+  when !knows 1257495
+  learn 1257495 "Bottomless Reagent Bag"
+
+step Cloak of Earth and Sky (300)
+  tip Drops from: Druid of the Claw in Hyjal Summit, Deepscar Brute in The Barrow Deeps.
+  when !knows 1306544
+  learn 1306544 "Cloak of Earth and Sky"
+
+step Fel Cape (300)
+  tip Drops from: Druid of the Claw in Hyjal Summit, Frost Elemental in The Barrow Deeps.
+  when !knows 1306543
+  learn 1306543 "Fel Cape"
+
+step Felblood Soul Bag (300)
+  tip Drops from: Legashi Spiritcaller in The Barrow Deeps.
+  when !knows 1306545
+  learn 1306545 "Felblood Soul Bag"
+
+step Loom (300)
+  tip Boss drop: Baroness Anastari in Stratholme.
+  when !knows 1263080
+  learn 1263080 "Loom"
+
+step Mana-infused Cord (300)
+  tip Drops from: Druid of the Claw in Hyjal Summit, Frost Elemental in The Barrow Deeps, Deepscar Brute in The Barrow Deeps, Legashi Spiritcaller in The Barrow Deeps.
+  when !knows 1306541
+  learn 1306541 "Mana-infused Cord"
+
+step Rime-encrusted Boots (300)
+  tip Drops from: Druid of the Claw in Hyjal Summit, Frost Elemental in The Barrow Deeps, Doomed Naturalist in The Barrow Deeps, Fel Imp in The Barrow Deeps.
+  when !knows 1306542
+  learn 1306542 "Rime-encrusted Boots"
+
+step Robes of Fiery Devastation (300)
+  tip Drops from: Frost Elemental in The Barrow Deeps, Rotting Keeper in Hyjal Summit.
+  when !knows 1306540
+  learn 1306540 "Robes of Fiery Devastation"

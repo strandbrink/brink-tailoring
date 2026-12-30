@@ -1,0 +1,975 @@
+guide brink-tailoring/vendor
+title Tailoring missing: Vendor & Quest
+faction Alliance
+category Professions
+kind collectible
+keywords tailoring, recipe, pattern
+levels 1-60
+zone Stormwind City
+
+step Linen Reagent Bag (5)
+  tip Buy Pattern: Linen Reagent Bag from Alexandra Bolero in Stormwind or Jennabink Powerseam in Wetlands or Rann Flamespinner in Loch Modan or Lohgan Eva in Duskwood or Danielle Zipstitch in Duskwood or Sheri Zipstitch in Duskwood or Xizk Goodstitch in Stranglethorn Vale or Franklin Hamar in Redridge Mountains or Captured Servant of Azora in Redridge Mountains or Elynna in Darnassus or Valdaron in Darkshore or Poranna Snowbraid in Ironforge or Vizzklick in Tanaris or Brienna Starglow in Feralas or Darnall in Moonglade or Outfitter Eric in Ironforge or Reagent Bot or Dominique Stefano in Alterac Mountains or Taleen Shimmerthread in Zephras Isle or Othesia Evengale in Zephras Isle or Repair Bot or Ellie Stonebrow in Ironforge or Antonio Bolero in Stormwind or Dani'ill in Darnassus or Stitch Pinwizzle in Riverglades.
+  when !knows 1257013
+  buy 253665 "Pattern: Linen Reagent Bag" npc 1347
+  learn 1257013 "Linen Reagent Bag"
+
+step Blue Linen Vest (35)
+  tip Buy Pattern: Blue Linen Vest from Tharynn Bouden in Elwynn Forest or Valdaron in Darkshore.
+  when !knows 7630
+  buy 6270 "Pattern: Blue Linen Vest" npc 66
+  learn 7630 "Blue Linen Vest"
+
+step Blue Linen Robe (45)
+  tip Buy Pattern: Blue Linen Robe from Drake Lindgren in Elwynn Forest or Ranik in The Barrens or Elynna in Darnassus.
+  when !knows 7633
+  buy 6272 "Pattern: Blue Linen Robe" npc 4168
+  learn 7633 "Blue Linen Robe"
+
+step Azure Stormsewn Cord (50)
+  tip Buy Pattern: Azure Stormsewn Cord from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301466
+  buy 276973 "Pattern: Azure Stormsewn Cord" npc 254151
+  learn 1301466 "Azure Stormsewn Cord"
+
+step Azure Stormsewn Cuffs (50)
+  tip Buy Pattern: Azure Stormsewn Cuffs from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301464
+  buy 276971 "Pattern: Azure Stormsewn Cuffs" npc 254151
+  learn 1301464 "Azure Stormsewn Cuffs"
+
+step Cloudy Stormsewn Cord (50)
+  tip Buy Pattern: Cloudy Stormsewn Cord from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301442
+  buy 276949 "Pattern: Cloudy Stormsewn Cord" npc 254151
+  learn 1301442 "Cloudy Stormsewn Cord"
+
+step Cloudy Stormsewn Cuffs (50)
+  tip Buy Pattern: Cloudy Stormsewn Cuffs from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301440
+  buy 276947 "Pattern: Cloudy Stormsewn Cuffs" npc 254151
+  learn 1301440 "Cloudy Stormsewn Cuffs"
+
+step Red Linen Bag (50)
+  tip Buy Pattern: Red Linen Bag from Gina MacGregor in Westfall or Valdaron in Darkshore. Also: Drops from: Defias Looter in Westfall, Pyrewood Tailor in Silverpine Forest.
+  when !knows 6686
+  buy 5771 "Pattern: Red Linen Bag" npc 843
+  learn 6686 "Red Linen Bag"
+
+step Azure Stormsewn Handwraps (55)
+  tip Buy Pattern: Azure Stormsewn Handwraps from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301465
+  buy 276972 "Pattern: Azure Stormsewn Handwraps" npc 254151
+  learn 1301465 "Azure Stormsewn Handwraps"
+
+step Azure Stormsewn Shoes (55)
+  tip Buy Pattern: Azure Stormsewn Shoes from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301469
+  buy 276975 "Pattern: Azure Stormsewn Shoes" npc 254151
+  learn 1301469 "Azure Stormsewn Shoes"
+
+step Cloudy Stormsewn Handwraps (55)
+  tip Buy Pattern: Cloudy Stormsewn Handwraps from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301441
+  buy 276948 "Pattern: Cloudy Stormsewn Handwraps" npc 254151
+  learn 1301441 "Cloudy Stormsewn Handwraps"
+
+step Cloudy Stormsewn Shoes (55)
+  tip Buy Pattern: Cloudy Stormsewn Shoes from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Friendly. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301444
+  buy 276951 "Pattern: Cloudy Stormsewn Shoes" npc 254151
+  learn 1301444 "Cloudy Stormsewn Shoes"
+
+step Azure Stormsewn Leggings (60)
+  tip Buy Pattern: Azure Stormsewn Leggings from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Honored. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301468
+  buy 276974 "Pattern: Azure Stormsewn Leggings" npc 254151
+  learn 1301468 "Azure Stormsewn Leggings"
+
+step Azure Stormsewn Vest (60)
+  tip Buy Pattern: Azure Stormsewn Vest from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Honored. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301463
+  buy 276970 "Pattern: Azure Stormsewn Vest" npc 254151
+  learn 1301463 "Azure Stormsewn Vest"
+
+step Cloudy Stormsewn Leggings (60)
+  tip Buy Pattern: Cloudy Stormsewn Leggings from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Honored. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301443
+  buy 276950 "Pattern: Cloudy Stormsewn Leggings" npc 254151
+  learn 1301443 "Cloudy Stormsewn Leggings"
+
+step Cloudy Stormsewn Vest (60)
+  tip Buy Pattern: Cloudy Stormsewn Vest from Vayn Moongaze in Zephras Isle. Requires Nightclaw Druids - Honored. Farm it with Polestar's Nightclaw Druids reputation guide.
+  when !knows 1301439
+  buy 276946 "Pattern: Cloudy Stormsewn Vest" npc 254151
+  learn 1301439 "Cloudy Stormsewn Vest"
+
+step Flame Boots (60)
+  tip Buy Pattern: Flame Boots from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257372
+  buy 253894 "Pattern: Flame Boots" npc 256735
+  learn 1257372 "Flame Boots"
+
+step Pearly Boots (60)
+  tip Buy Pattern: Pearly Boots from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257374
+  buy 253898 "Pattern: Pearly Boots" npc 256735
+  learn 1257374 "Pearly Boots"
+
+step Pristine Boots (60)
+  tip Buy Pattern: Pristine Boots from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257370
+  buy 253890 "Pattern: Pristine Boots" npc 256735
+  learn 1257370 "Pristine Boots"
+
+step Shadow Boots (60)
+  tip Buy Pattern: Shadow Boots from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257373
+  buy 253896 "Pattern: Shadow Boots" npc 256735
+  learn 1257373 "Shadow Boots"
+
+step Shining Boots (60)
+  tip Buy Pattern: Shining Boots from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257375
+  buy 253900 "Pattern: Shining Boots" npc 256735
+  learn 1257375 "Shining Boots"
+
+step Silky Boots (60)
+  tip Buy Pattern: Silky Boots from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257371
+  buy 253892 "Pattern: Silky Boots" npc 256735
+  learn 1257371 "Silky Boots"
+
+step Woolen Reagent Bag (70)
+  tip Buy Pattern: Woolen Reagent Bag from Alexandra Bolero in Stormwind or Jennabink Powerseam in Wetlands or Rann Flamespinner in Loch Modan or Lohgan Eva in Duskwood or Danielle Zipstitch in Duskwood or Sheri Zipstitch in Duskwood or Xizk Goodstitch in Stranglethorn Vale or Franklin Hamar in Redridge Mountains or Captured Servant of Azora in Redridge Mountains or Elynna in Darnassus or Valdaron in Darkshore or Poranna Snowbraid in Ironforge or Vizzklick in Tanaris or Brienna Starglow in Feralas or Darnall in Moonglade or Outfitter Eric in Ironforge or Reagent Bot or Dominique Stefano in Alterac Mountains or Taleen Shimmerthread in Zephras Isle or Othesia Evengale in Zephras Isle or Repair Bot or Ellie Stonebrow in Ironforge or Antonio Bolero in Stormwind or Dani'ill in Darnassus or Stitch Pinwizzle in Riverglades.
+  when !knows 1257017
+  buy 253668 "Pattern: Woolen Reagent Bag" npc 1347
+  learn 1257017 "Woolen Reagent Bag"
+
+step Blue Overalls (75)
+  tip Buy Pattern: Blue Overalls from Gina MacGregor in Westfall or Alexandra Bolero in Stormwind.
+  when !knows 7639
+  buy 6274 "Pattern: Blue Overalls" npc 1347
+  learn 7639 "Blue Overalls"
+
+step Flame Gloves (75)
+  tip Buy Pattern: Flame Gloves from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257384
+  buy 253918 "Pattern: Flame Gloves" npc 256735
+  learn 1257384 "Flame Gloves"
+
+step Pearly Gloves (75)
+  tip Buy Pattern: Pearly Gloves from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257386
+  buy 253922 "Pattern: Pearly Gloves" npc 256735
+  learn 1257386 "Pearly Gloves"
+
+step Pristine Gloves (75)
+  tip Buy Pattern: Pristine Gloves from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257382
+  buy 253914 "Pattern: Pristine Gloves" npc 256735
+  learn 1257382 "Pristine Gloves"
+
+step Shadow Gloves (75)
+  tip Buy Pattern: Shadow Gloves from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257385
+  buy 253920 "Pattern: Shadow Gloves" npc 256735
+  learn 1257385 "Shadow Gloves"
+
+step Shining Gloves (75)
+  tip Buy Pattern: Shining Gloves from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257387
+  buy 253924 "Pattern: Shining Gloves" npc 256735
+  learn 1257387 "Shining Gloves"
+
+step Silky Gloves (75)
+  tip Buy Pattern: Silky Gloves from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257383
+  buy 253916 "Pattern: Silky Gloves" npc 256735
+  learn 1257383 "Silky Gloves"
+
+step Flame Sash (85)
+  tip Buy Pattern: Flame Sash from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257390
+  buy 253930 "Pattern: Flame Sash" npc 256735
+  learn 1257390 "Flame Sash"
+
+step Pearly Sash (85)
+  tip Buy Pattern: Pearly Sash from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257392
+  buy 253934 "Pattern: Pearly Sash" npc 256735
+  learn 1257392 "Pearly Sash"
+
+step Pristine Sash (85)
+  tip Buy Pattern: Pristine Sash from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257388
+  buy 253926 "Pattern: Pristine Sash" npc 256735
+  learn 1257388 "Pristine Sash"
+
+step Shadow Sash (85)
+  tip Buy Pattern: Shadow Sash from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257391
+  buy 253932 "Pattern: Shadow Sash" npc 256735
+  learn 1257391 "Shadow Sash"
+
+step Shining Sash (85)
+  tip Buy Pattern: Shining Sash from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257393
+  buy 253936 "Pattern: Shining Sash" npc 256735
+  learn 1257393 "Shining Sash"
+
+step Silky Sash (85)
+  tip Buy Pattern: Silky Sash from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257389
+  buy 253928 "Pattern: Silky Sash" npc 256735
+  learn 1257389 "Silky Sash"
+
+step Greater Adept's Robe (90)
+  tip Buy Pattern: Greater Adept's Robe from Jennabink Powerseam in Wetlands or Rann Flamespinner in Loch Modan or Sheri Zipstitch in Duskwood or Ranik in The Barrens or Elynna in Darnassus.
+  when !knows 7643
+  buy 6275 "Pattern: Greater Adept's Robe" npc 4168
+  learn 7643 "Greater Adept's Robe"
+
+step Red Woolen Bag (90)
+  tip Buy Pattern: Red Woolen Bag from Amy Davenport in Redridge Mountains or Jennabink Powerseam in Wetlands or Rann Flamespinner in Loch Modan or Zixil in Hillsbrad Foothills or Kiknikle in The Barrens or Valdaron in Darkshore. Also: Drops from: Defias Renegade Mage in Westfall, Hillsbrad Tailor in Hillsbrad Foothills.
+  when !knows 6688
+  buy 5772 "Pattern: Red Woolen Bag" npc 777
+  learn 6688 "Red Woolen Bag"
+
+step Flame Circlet (100)
+  tip Buy Pattern: Flame Circlet from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257402
+  buy 253954 "Pattern: Flame Circlet" npc 256735
+  learn 1257402 "Flame Circlet"
+
+step Pearly Circlet (100)
+  tip Buy Pattern: Pearly Circlet from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257404
+  buy 253958 "Pattern: Pearly Circlet" npc 256735
+  learn 1257404 "Pearly Circlet"
+
+step Pristine Circlet (100)
+  tip Buy Pattern: Pristine Circlet from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257400
+  buy 253950 "Pattern: Pristine Circlet" npc 256735
+  learn 1257400 "Pristine Circlet"
+
+step Shadow Circlet (100)
+  tip Buy Pattern: Shadow Circlet from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257403
+  buy 253956 "Pattern: Shadow Circlet" npc 256735
+  learn 1257403 "Shadow Circlet"
+
+step Shining Circlet (100)
+  tip Buy Pattern: Shining Circlet from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257405
+  buy 253960 "Pattern: Shining Circlet" npc 256735
+  learn 1257405 "Shining Circlet"
+
+step Silky Circlet (100)
+  tip Buy Pattern: Silky Circlet from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257401
+  buy 253952 "Pattern: Silky Circlet" npc 256735
+  learn 1257401 "Silky Circlet"
+
+step Bright Yellow Shirt (110)
+  tip Buy Pattern: Bright Yellow Shirt from Danielle Zipstitch in Duskwood.
+  when !knows 3869
+  buy 14627 "Pattern: Bright Yellow Shirt" npc 2668
+  learn 3869 "Bright Yellow Shirt"
+
+step Flame Gown (110)
+  tip Buy Pattern: Flame Gown from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257408
+  buy 253966 "Pattern: Flame Gown" npc 256735
+  learn 1257408 "Flame Gown"
+
+step Pearly Gown (110)
+  tip Buy Pattern: Pearly Gown from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257410
+  buy 253970 "Pattern: Pearly Gown" npc 256735
+  learn 1257410 "Pearly Gown"
+
+step Pristine Gown (110)
+  tip Buy Pattern: Pristine Gown from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257406
+  buy 253962 "Pattern: Pristine Gown" npc 256735
+  learn 1257406 "Pristine Gown"
+
+step Shadow Gown (110)
+  tip Buy Pattern: Shadow Gown from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257409
+  buy 253968 "Pattern: Shadow Gown" npc 256735
+  learn 1257409 "Shadow Gown"
+
+step Shining Gown (110)
+  tip Buy Pattern: Shining Gown from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257411
+  buy 253972 "Pattern: Shining Gown" npc 256735
+  learn 1257411 "Shining Gown"
+
+step Silky Gown (110)
+  tip Buy Pattern: Silky Gown from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257407
+  buy 253964 "Pattern: Silky Gown" npc 256735
+  learn 1257407 "Silky Gown"
+
+step Azure Silk Gloves (120)
+  tip Buy Pattern: Azure Silk Gloves from Wenna Silkbeard in Wetlands.
+  when !knows 3854
+  buy 7114 "Pattern: Azure Silk Gloves" npc 2679
+  learn 3854 "Azure Silk Gloves"
+
+step Dark Silk Shirt (120)
+  tip Buy Pattern: Dark Silk Shirt from Sheri Zipstitch in Duskwood or Super-Seller 680 in Desolace.
+  when !knows 3870
+  buy 6401 "Pattern: Dark Silk Shirt" npc 2669
+  learn 3870 "Dark Silk Shirt"
+
+step Flame Leggings (125)
+  tip Buy Pattern: Flame Leggings from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257421
+  buy 253992 "Pattern: Flame Leggings" npc 256735
+  learn 1257421 "Flame Leggings"
+
+step Pearly Leggings (125)
+  tip Buy Pattern: Pearly Leggings from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257423
+  buy 253996 "Pattern: Pearly Leggings" npc 256735
+  learn 1257423 "Pearly Leggings"
+
+step Pristine Leggings (125)
+  tip Buy Pattern: Pristine Leggings from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257419
+  buy 253988 "Pattern: Pristine Leggings" npc 256735
+  learn 1257419 "Pristine Leggings"
+
+step Shadow Leggings (125)
+  tip Buy Pattern: Shadow Leggings from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257422
+  buy 253994 "Pattern: Shadow Leggings" npc 256735
+  learn 1257422 "Shadow Leggings"
+
+step Shining Leggings (125)
+  tip Buy Pattern: Shining Leggings from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257424
+  buy 253998 "Pattern: Shining Leggings" npc 256735
+  learn 1257424 "Shining Leggings"
+
+step Silk Reagent Bag (125)
+  tip Buy Pattern: Silk Reagent Bag from Molkar in Desolace or Gorhak in Desolace. Quest: I Need a Tailor from Molkar in Desolace.
+  when !knows 1257412
+  buy 253974 "Pattern: Silk Reagent Bag" npc 253140
+  learn 1257412 "Silk Reagent Bag"
+
+step Silky Leggings (125)
+  tip Buy Pattern: Silky Leggings from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257420
+  buy 253990 "Pattern: Silky Leggings" npc 256735
+  learn 1257420 "Silky Leggings"
+
+step Enchanter's Cowl (130)
+  tip Buy Pattern: Enchanter's Cowl from Xizk Goodstitch in Stranglethorn Vale or Super-Seller 680 in Desolace.
+  when !knows 3857
+  buy 14630 "Pattern: Enchanter's Cowl" npc 2670
+  learn 3857 "Enchanter's Cowl"
+
+step Azure Silk Cloak (140)
+  tip Buy Pattern: Azure Silk Cloak from Brienna Starglow in Feralas or Norvin Alderman in Alterac Mountains.
+  when !knows 8786
+  buy 7089 "Pattern: Azure Silk Cloak" npc 6576
+  learn 8786 "Azure Silk Cloak"
+
+step Tuxedo Jacket (140)
+  tip Buy Pattern: Tuxedo Jacket from Outfitter Eric in Ironforge.
+  when !knows 12093
+  buy 10326 "Pattern: Tuxedo Jacket" npc 8681
+  learn 12093 "Tuxedo Jacket"
+
+step Tuxedo Pants (140)
+  tip Buy Pattern: Tuxedo Pants from Outfitter Eric in Ironforge.
+  when !knows 12089
+  buy 10323 "Pattern: Tuxedo Pants" npc 8681
+  learn 12089 "Tuxedo Pants"
+
+step White Wedding Dress (140)
+  tip Buy Pattern: White Wedding Dress from Alexandra Bolero in Stormwind.
+  when !knows 12091
+  buy 10325 "Pattern: White Wedding Dress" npc 1347
+  learn 12091 "White Wedding Dress"
+
+step Crimson Silk Cloak (145)
+  tip Buy Pattern: Crimson Silk Cloak from Xizk Goodstitch in Stranglethorn Vale or Super-Seller 680 in Desolace or Norvin Alderman in Alterac Mountains.
+  when !knows 8789
+  buy 7087 "Pattern: Crimson Silk Cloak" npc 2670
+  learn 8789 "Crimson Silk Cloak"
+
+step Black Handwraps (165)
+  tip Buy Pattern: Black Handwraps from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257439
+  buy 254028 "Pattern: Black Handwraps" npc 256735
+  learn 1257439 "Black Handwraps"
+
+step Black Swashbuckler's Shirt (165)
+  tip Buy Pattern: Black Swashbuckler's Shirt from Narkk in Stranglethorn Vale.
+  when !knows 3873
+  buy 10728 "Pattern: Black Swashbuckler's Shirt" npc 2663
+  learn 3873 "Black Swashbuckler's Shirt"
+
+step Fiery Handwraps (165)
+  tip Buy Pattern: Fiery Handwraps from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257438
+  buy 254026 "Pattern: Fiery Handwraps" npc 256735
+  learn 1257438 "Fiery Handwraps"
+
+step Frothing Handwraps (165)
+  tip Buy Pattern: Frothing Handwraps from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257437
+  buy 254024 "Pattern: Frothing Handwraps" npc 256735
+  learn 1257437 "Frothing Handwraps"
+
+step Golden Handwraps (165)
+  tip Buy Pattern: Golden Handwraps from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257440
+  buy 254030 "Pattern: Golden Handwraps" npc 256735
+  learn 1257440 "Golden Handwraps"
+
+step Icy Cloak (165)
+  tip Buy Pattern: Icy Cloak from Micha Yance in Hillsbrad Foothills. Also: Drops from: Shadowforge Surveyor in Badlands.
+  when !knows 3862
+  buy 4355 "Pattern: Icy Cloak" npc 2381
+  learn 3862 "Icy Cloak"
+
+step Radiant Handwraps (165)
+  tip Buy Pattern: Radiant Handwraps from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257441
+  buy 254032 "Pattern: Radiant Handwraps" npc 256735
+  learn 1257441 "Radiant Handwraps"
+
+step Crimson Silk Robe (170)
+  tip Buy Pattern: Crimson Silk Robe from Vizzklick in Tanaris or Stitch Pinwizzle in Riverglades.
+  when !knows 8802
+  buy 7088 "Pattern: Crimson Silk Robe" npc 6568
+  learn 8802 "Crimson Silk Robe"
+
+step Azure Stormsewn Cowl (175)
+  tip Buy Pattern: Azure Stormsewn Cowl from Archmage Alvareaux in Alterac Mountains. Requires Kirin Tor - Friendly. Farm it with Polestar's Kirin Tor reputation guide.
+  when !knows 1301540
+  buy 276990 "Pattern: Azure Stormsewn Cowl" npc 32287
+  learn 1301540 "Azure Stormsewn Cowl"
+
+step Azure Stormsewn Epaulets (175)
+  tip Buy Pattern: Azure Stormsewn Epaulets from Archmage Alvareaux in Alterac Mountains. Requires Kirin Tor - Friendly. Farm it with Polestar's Kirin Tor reputation guide.
+  when !knows 1301541
+  buy 276991 "Pattern: Azure Stormsewn Epaulets" npc 32287
+  learn 1301541 "Azure Stormsewn Epaulets"
+
+step Orange Martial Shirt (185)
+  tip Buy Pattern: Orange Martial Shirt from Elynna in Darnassus.
+  when !knows 12064
+  buy 10311 "Pattern: Orange Martial Shirt" npc 4168
+  learn 12064 "Orange Martial Shirt"
+
+step Enchanted Mageweave Pouch (190)
+  tip Buy Pattern: Enchanted Mageweave Pouch from Jessara Cordell in Stormwind or Vaean in Darnassus or Tilli Thistlefuzz in Ironforge or Kania in Silithus or Nasalanna Windsinger in Zephras Isle.
+  when !knows 27658
+  buy 22307 "Pattern: Enchanted Mageweave Pouch" npc 1318
+  learn 27658 "Enchanted Mageweave Pouch"
+
+step Lavender Mageweave Shirt (190)
+  tip Buy Pattern: Lavender Mageweave Shirt from Outfitter Eric in Ironforge.
+  when !knows 12075
+  buy 10314 "Pattern: Lavender Mageweave Shirt" npc 8681
+  learn 12075 "Lavender Mageweave Shirt"
+
+step Mageweave Reagent Bag (190)
+  tip Buy Pattern: Mageweave Reagent Bag from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257443
+  buy 254036 "Pattern: Mageweave Reagent Bag" npc 256735
+  learn 1257443 "Mageweave Reagent Bag"
+
+step Netherflame Shoulders (195)
+  tip Buy Pattern: Netherflame Shoulders from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257452
+  buy 254054 "Pattern: Netherflame Shoulders" npc 256735
+  learn 1257452 "Netherflame Shoulders"
+
+step Netherfroth Shoulders (195)
+  tip Buy Pattern: Netherfroth Shoulders from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257451
+  buy 254052 "Pattern: Netherfroth Shoulders" npc 256735
+  learn 1257451 "Netherfroth Shoulders"
+
+step Nethergeld Shoulders (195)
+  tip Buy Pattern: Nethergeld Shoulders from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257450
+  buy 254050 "Pattern: Nethergeld Shoulders" npc 256735
+  learn 1257450 "Nethergeld Shoulders"
+
+step Netherlight Shoulders (195)
+  tip Buy Pattern: Netherlight Shoulders from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257455
+  buy 254060 "Pattern: Netherlight Shoulders" npc 256735
+  learn 1257455 "Netherlight Shoulders"
+
+step Netherpearl Shoulders (195)
+  tip Buy Pattern: Netherpearl Shoulders from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257453
+  buy 254056 "Pattern: Netherpearl Shoulders" npc 256735
+  learn 1257453 "Netherpearl Shoulders"
+
+step Nethershine Shoulders (195)
+  tip Buy Pattern: Nethershine Shoulders from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257454
+  buy 254058 "Pattern: Nethershine Shoulders" npc 256735
+  learn 1257454 "Nethershine Shoulders"
+
+step Pink Mageweave Shirt (195)
+  tip Buy Pattern: Pink Mageweave Shirt from Outfitter Eric in Ironforge.
+  when !knows 12080
+  buy 10317 "Pattern: Pink Mageweave Shirt" npc 8681
+  learn 12080 "Pink Mageweave Shirt"
+
+step Admiral's Hat (200)
+  tip Buy Pattern: Admiral's Hat from Cowardly Crosby in Stranglethorn Vale. Also: Drops from: Bloodsail Swabby in Stranglethorn Vale.
+  when !knows 12081
+  buy 10318 "Pattern: Admiral's Hat" npc 2672
+  learn 12081 "Admiral's Hat"
+
+step Shadoweave Mask (200)
+  tip Quest: The Undermarket from Nilith Lokrav in Searing Gorge.
+  when !knows 12086
+  learn 12086 "Shadoweave Mask"
+
+step Tuxedo Shirt (200)
+  tip Buy Pattern: Tuxedo Shirt from Outfitter Eric in Ironforge.
+  when !knows 12085
+  buy 10321 "Pattern: Tuxedo Shirt" npc 8681
+  learn 12085 "Tuxedo Shirt"
+
+step Festival Dress (205)
+  tip Quest: Festive Recipes from Fariel Starsong in Moonglade.
+  when !knows 26403
+  learn 26403 "Festival Dress"
+
+step Festival Suit (205)
+  tip Quest: Festive Recipes from Fariel Starsong in Moonglade.
+  when !knows 26407
+  learn 26407 "Festival Suit"
+
+step Netherflame Cuffs (205)
+  tip Buy Pattern: Netherflame Cuffs from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257458
+  buy 254066 "Pattern: Netherflame Cuffs" npc 256735
+  learn 1257458 "Netherflame Cuffs"
+
+step Netherfroth Cuffs (205)
+  tip Buy Pattern: Netherfroth Cuffs from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257457
+  buy 254064 "Pattern: Netherfroth Cuffs" npc 256735
+  learn 1257457 "Netherfroth Cuffs"
+
+step Nethergeld Cuffs (205)
+  tip Buy Pattern: Nethergeld Cuffs from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257456
+  buy 254062 "Pattern: Nethergeld Cuffs" npc 256735
+  learn 1257456 "Nethergeld Cuffs"
+
+step Netherlight Cuffs (205)
+  tip Buy Pattern: Netherlight Cuffs from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257461
+  buy 254072 "Pattern: Netherlight Cuffs" npc 256735
+  learn 1257461 "Netherlight Cuffs"
+
+step Netherpearl Cuffs (205)
+  tip Buy Pattern: Netherpearl Cuffs from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257459
+  buy 254068 "Pattern: Netherpearl Cuffs" npc 256735
+  learn 1257459 "Netherpearl Cuffs"
+
+step Nethershine Cuffs (205)
+  tip Buy Pattern: Nethershine Cuffs from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257460
+  buy 254070 "Pattern: Nethershine Cuffs" npc 256735
+  learn 1257460 "Nethershine Cuffs"
+
+step Black Waistcord (215)
+  tip Buy Pattern: Black Waistcord from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257469
+  buy 254088 "Pattern: Black Waistcord" npc 256735
+  learn 1257469 "Black Waistcord"
+
+step Fiery Waistcord (215)
+  tip Buy Pattern: Fiery Waistcord from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257468
+  buy 254086 "Pattern: Fiery Waistcord" npc 256735
+  learn 1257468 "Fiery Waistcord"
+
+step Frothing Waistcord (215)
+  tip Buy Pattern: Frothing Waistcord from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257467
+  buy 254084 "Pattern: Frothing Waistcord" npc 256735
+  learn 1257467 "Frothing Waistcord"
+
+step Gilded Waistcord (215)
+  tip Buy Pattern: Gilded Waistcord from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257466
+  buy 254082 "Pattern: Gilded Waistcord" npc 256735
+  learn 1257466 "Gilded Waistcord"
+
+step Golden Waistcord (215)
+  tip Buy Pattern: Golden Waistcord from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257470
+  buy 254090 "Pattern: Golden Waistcord" npc 256735
+  learn 1257470 "Golden Waistcord"
+
+step Radiant Waistcord (215)
+  tip Buy Pattern: Radiant Waistcord from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257471
+  buy 254092 "Pattern: Radiant Waistcord" npc 256735
+  learn 1257471 "Radiant Waistcord"
+
+step Runecloth Bag (215)
+  tip Buy Pattern: Runecloth Bag from Qia in Winterspring. Also: Drops from: Ice Thistle Yeti in Winterspring.
+  when !knows 18405
+  buy 14468 "Pattern: Runecloth Bag" npc 11189
+  learn 18405 "Runecloth Bag"
+
+step Runecloth Reagent Bag (215)
+  tip Buy Pattern: Runecloth Reagent Bag from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257465
+  buy 254080 "Pattern: Runecloth Reagent Bag" npc 256735
+  learn 1257465 "Runecloth Reagent Bag"
+
+step Runecloth Robe (215)
+  tip Buy Pattern: Runecloth Robe from Darnall in Moonglade.
+  when !knows 18406
+  buy 14469 "Pattern: Runecloth Robe" npc 7940
+  learn 18406 "Runecloth Robe"
+
+step Soul Pouch (215)
+  tip Buy Pattern: Soul Pouch from Vizzklick in Tanaris or Stitch Pinwizzle in Riverglades.
+  when !knows 26085
+  buy 21358 "Pattern: Soul Pouch" npc 6568
+  learn 26085 "Soul Pouch"
+
+step Runecloth Cloak (220)
+  tip Buy Pattern: Runecloth Cloak from Darnall in Moonglade.
+  when !knows 18409
+  buy 14472 "Pattern: Runecloth Cloak" npc 7940
+  learn 18409 "Runecloth Cloak"
+
+step Cenarion Herb Bag (230)
+  tip Buy Pattern: Cenarion Herb Bag from Mishta in Silithus. Requires Cenarion Circle - Friendly. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 27724
+  buy 22310 "Pattern: Cenarion Herb Bag" npc 15179
+  learn 27724 "Cenarion Herb Bag"
+
+step Enchanted Runecloth Bag (230)
+  tip Buy Pattern: Enchanted Runecloth Bag from Lokhtos Darkbargainer or Kania in Silithus.
+  when !knows 27659
+  buy 22308 "Pattern: Enchanted Runecloth Bag" npc 15419
+  learn 27659 "Enchanted Runecloth Bag"
+
+step Felcloth Pants (230)
+  tip Buy Pattern: Felcloth Pants from Lorelae Wintersong in Moonglade.
+  when !knows 18419
+  buy 14483 "Pattern: Felcloth Pants" npc 12022
+  learn 18419 "Felcloth Pants"
+
+step Mooncloth (230)
+  tip Buy Pattern: Mooncloth from Qia in Winterspring.
+  when !knows 18560
+  buy 14526 "Pattern: Mooncloth" npc 11189
+  learn 18560 "Mooncloth"
+
+step Runecloth Gloves (230)
+  tip Buy Pattern: Runecloth Gloves from Qia in Winterspring.
+  when !knows 18417
+  buy 14481 "Pattern: Runecloth Gloves" npc 11189
+  learn 18417 "Runecloth Gloves"
+
+step Black Sandals (235)
+  tip Buy Pattern: Black Sandals from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257482
+  buy 254114 "Pattern: Black Sandals" npc 256735
+  learn 1257482 "Black Sandals"
+
+step Fiery Sandals (235)
+  tip Buy Pattern: Fiery Sandals from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257481
+  buy 254112 "Pattern: Fiery Sandals" npc 256735
+  learn 1257481 "Fiery Sandals"
+
+step Frothing Sandals (235)
+  tip Buy Pattern: Frothing Sandals from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257480
+  buy 254110 "Pattern: Frothing Sandals" npc 256735
+  learn 1257480 "Frothing Sandals"
+
+step Gilded Sandals (235)
+  tip Buy Pattern: Gilded Sandals from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257479
+  buy 254108 "Pattern: Gilded Sandals" npc 256735
+  learn 1257479 "Gilded Sandals"
+
+step Golden Sandals (235)
+  tip Buy Pattern: Golden Sandals from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257483
+  buy 254116 "Pattern: Golden Sandals" npc 256735
+  learn 1257483 "Golden Sandals"
+
+step Radiant Sandals (235)
+  tip Buy Pattern: Radiant Sandals from Mivin Shadowweave in Redridge Mountains.
+  when !knows 1257484
+  buy 254118 "Pattern: Radiant Sandals" npc 256735
+  learn 1257484 "Radiant Sandals"
+
+step Runecloth Boots (235)
+  tip Buy Pattern: Runecloth Boots from Darnall in Moonglade.
+  when !knows 18423
+  buy 14488 "Pattern: Runecloth Boots" npc 7940
+  learn 18423 "Runecloth Boots"
+
+step Red Winter Clothes (250)
+  tip Buy Pattern: Red Winter Clothes from Wulmort Jinglepocket in Ironforge or Khole Jinglepocket in Stormwind.
+  when !knows 44958
+  buy 34319 "Pattern: Red Winter Clothes" npc 13433
+  learn 44958 "Red Winter Clothes"
+
+step Runecloth Cuffs (250)
+  tip Buy Pattern: Runecloth Cuffs from Pexmit in Mount Hyjal.
+  when !knows 1257487
+  buy 254124 "Pattern: Runecloth Cuffs" npc 266901
+  learn 1257487 "Runecloth Cuffs"
+
+step Argent Boots (255)
+  tip Buy Pattern: Argent Boots from Argent Quartermaster Lightspark in Western Plaguelands or Quartermaster Miranda Breechlock in Eastern Plaguelands. Requires Argent Dawn - Honored. Farm it with Polestar's Argent Dawn reputation guide.
+  when !knows 23664
+  buy 227896 "Pattern: Argent Boots" npc 10857
+  learn 23664 "Argent Boots"
+
+step Mooncloth Reagent Bag (255)
+  tip Buy Pattern: Mooncloth Reagent Bag from Dala Fairmaw in Mount Hyjal. Requires Barkskin Burrow - Honored.
+  when !knows 1257492
+  buy 254134 "Pattern: Mooncloth Reagent Bag" npc 256629
+  learn 1257492 "Mooncloth Reagent Bag"
+
+step Satchel of Cenarius (255)
+  tip Buy Pattern: Satchel of Cenarius from Mishta in Silithus. Requires Cenarion Circle - Revered. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 27725
+  buy 22312 "Pattern: Satchel of Cenarius" npc 15179
+  learn 27725 "Satchel of Cenarius"
+
+step Wisdom of the Timbermaw (255)
+  tip Buy Pattern: Wisdom of the Timbermaw from Meilosh in Felwood. Requires Timbermaw Hold - Honored. Farm it with Polestar's Timbermaw Hold reputation guide.
+  when !knows 23662
+  buy 19215 "Pattern: Wisdom of the Timbermaw" npc 11557
+  learn 23662 "Wisdom of the Timbermaw"
+
+step Mooncloth Robe (275)
+  tip Buy Pattern: Mooncloth Robe from Shen'dralar Provisioner in Dire Maul.
+  when !knows 22902
+  buy 18487 "Pattern: Mooncloth Robe"
+  learn 22902 "Mooncloth Robe"
+
+step Mooncloth Boots (285)
+  tip Quest: Sacred Cloth from Meilosh in Felwood.
+  when !knows 19435
+  learn 19435 "Mooncloth Boots"
+
+step Swarmtender's Gloves (285)
+  tip Buy Pattern: Swarmtender's Gloves from Mishta in Silithus. Requires Cenarion Circle - Friendly. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 1297123
+  buy 275583 "Pattern: Swarmtender's Gloves" npc 15179
+  learn 1297123 "Swarmtender's Gloves"
+
+step Venomspew Gloves (285)
+  tip Buy Pattern: Venomspew Gloves from Mishta in Silithus. Requires Cenarion Circle - Friendly. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 1297120
+  buy 275580 "Pattern: Venomspew Gloves" npc 15179
+  learn 1297120 "Venomspew Gloves"
+
+step Argent Shoulders (290)
+  tip Buy Pattern: Argent Shoulders from Argent Quartermaster Lightspark in Western Plaguelands or Quartermaster Miranda Breechlock in Eastern Plaguelands. Requires Argent Dawn - Revered. Farm it with Polestar's Argent Dawn reputation guide.
+  when !knows 23665
+  buy 227897 "Pattern: Argent Shoulders" npc 10857
+  learn 23665 "Argent Shoulders"
+
+step Mantle of the Timbermaw (290)
+  tip Buy Pattern: Mantle of the Timbermaw from Meilosh in Felwood. Requires Timbermaw Hold - Revered. Farm it with Polestar's Timbermaw Hold reputation guide.
+  when !knows 23663
+  buy 19218 "Pattern: Mantle of the Timbermaw" npc 11557
+  learn 23663 "Mantle of the Timbermaw"
+
+step Swarmtender's Cord (290)
+  tip Buy Pattern: Swarmtender's Cord from Mishta in Silithus. Requires Cenarion Circle - Honored. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 1297124
+  buy 275584 "Pattern: Swarmtender's Cord" npc 15179
+  learn 1297124 "Swarmtender's Cord"
+
+step Venomspew Cord (290)
+  tip Buy Pattern: Venomspew Cord from Mishta in Silithus. Requires Cenarion Circle - Honored. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 1297121
+  buy 275581 "Pattern: Venomspew Cord" npc 15179
+  learn 1297121 "Venomspew Cord"
+
+step Swarmtender's Footpads (295)
+  tip Buy Pattern: Swarmtender's Footpads from Mishta in Silithus. Requires Cenarion Circle - Honored. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 1297125
+  buy 275585 "Pattern: Swarmtender's Footpads" npc 15179
+  learn 1297125 "Swarmtender's Footpads"
+
+step Venomspew Footpads (295)
+  tip Buy Pattern: Venomspew Footpads from Mishta in Silithus. Requires Cenarion Circle - Honored. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 1297122
+  buy 275582 "Pattern: Venomspew Footpads" npc 15179
+  learn 1297122 "Venomspew Footpads"
+
+step Boots of Conviction (300)
+  tip Buy Pattern: Boots of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292964
+  buy 273995 "Pattern: Boots of Conviction" npc 264797
+  learn 1292964 "Boots of Conviction"
+
+step Demonheart Boots (300)
+  tip Buy Pattern: Demonheart Boots from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292980
+  buy 274011 "Pattern: Demonheart Boots" npc 264797
+  learn 1292980 "Demonheart Boots"
+
+step Demonheart Gloves (300)
+  tip Buy Pattern: Demonheart Gloves from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292978
+  buy 274009 "Pattern: Demonheart Gloves" npc 264797
+  learn 1292978 "Demonheart Gloves"
+
+step Demonheart Leggings (300)
+  tip Buy Pattern: Demonheart Leggings from Aisarra Nightmeadow in Mount Hyjal (needs a quest first).
+  when !knows 1292977
+  buy 274008 "Pattern: Demonheart Leggings" npc 264797
+  learn 1292977 "Demonheart Leggings"
+
+step Demonheart Spaulders (300)
+  tip Buy Pattern: Demonheart Spaulders from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292979
+  buy 274010 "Pattern: Demonheart Spaulders" npc 264797
+  learn 1292979 "Demonheart Spaulders"
+
+step Flarecore Gloves (300)
+  tip Buy Pattern: Flarecore Gloves from Lokhtos Darkbargainer. Requires Thorium Brotherhood - Friendly. Farm it with Polestar's Thorium Brotherhood reputation guide.
+  when !knows 20849
+  buy 17018 "Pattern: Flarecore Gloves"
+  learn 20849 "Flarecore Gloves"
+
+step Flarecore Leggings (300)
+  tip Buy Pattern: Flarecore Leggings from Lokhtos Darkbargainer. Requires Thorium Brotherhood - Revered. Farm it with Polestar's Thorium Brotherhood reputation guide.
+  when !knows 23667
+  buy 19220 "Pattern: Flarecore Leggings"
+  learn 23667 "Flarecore Leggings"
+
+step Flarecore Mantle (300)
+  tip Buy Pattern: Flarecore Mantle from Lokhtos Darkbargainer. Requires Thorium Brotherhood - Honored. Farm it with Polestar's Thorium Brotherhood reputation guide.
+  when !knows 20848
+  buy 17017 "Pattern: Flarecore Mantle"
+  learn 20848 "Flarecore Mantle"
+
+step Flarecore Robe (300)
+  tip Buy Pattern: Flarecore Robe from Lokhtos Darkbargainer. Requires Thorium Brotherhood - Honored. Farm it with Polestar's Thorium Brotherhood reputation guide.
+  when !knows 23666
+  buy 19219 "Pattern: Flarecore Robe"
+  learn 23666 "Flarecore Robe"
+
+step Gaea's Embrace (300)
+  tip Buy Pattern: Gaea's Embrace from Mishta in Silithus. Requires Cenarion Circle - Revered. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 28210
+  buy 22683 "Pattern: Gaea's Embrace" npc 15179
+  learn 28210 "Gaea's Embrace"
+
+step Gloves of Conviction (300)
+  tip Buy Pattern: Gloves of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292958
+  buy 273989 "Pattern: Gloves of Conviction" npc 264797
+  learn 1292958 "Gloves of Conviction"
+
+step Handguards of Conviction (300)
+  tip Buy Pattern: Handguards of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292962
+  buy 273993 "Pattern: Handguards of Conviction" npc 264797
+  learn 1292962 "Handguards of Conviction"
+
+step Leggings of Conviction (300)
+  tip Buy Pattern: Leggings of Conviction from Aisarra Nightmeadow in Mount Hyjal (needs a quest first).
+  when !knows 1292961
+  buy 273992 "Pattern: Leggings of Conviction" npc 264797
+  learn 1292961 "Leggings of Conviction"
+
+step Manaflare Boots (300)
+  tip Buy Pattern: Manaflare Boots from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292944
+  buy 273975 "Pattern: Manaflare Boots" npc 264797
+  learn 1292944 "Manaflare Boots"
+
+step Manaflare Gloves (300)
+  tip Buy Pattern: Manaflare Gloves from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292942
+  buy 273973 "Pattern: Manaflare Gloves" npc 264797
+  learn 1292942 "Manaflare Gloves"
+
+step Manaflare Mantle (300)
+  tip Buy Pattern: Manaflare Mantle from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292943
+  buy 273974 "Pattern: Manaflare Mantle" npc 264797
+  learn 1292943 "Manaflare Mantle"
+
+step Manaflare Pants (300)
+  tip Buy Pattern: Manaflare Pants from Aisarra Nightmeadow in Mount Hyjal (needs a quest first).
+  when !knows 1292941
+  buy 273972 "Pattern: Manaflare Pants" npc 264797
+  learn 1292941 "Manaflare Pants"
+
+step Mantle of Conviction (300)
+  tip Buy Pattern: Mantle of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292959
+  buy 273990 "Pattern: Mantle of Conviction" npc 264797
+  learn 1292959 "Mantle of Conviction"
+
+step Pants of Conviction (300)
+  tip Buy Pattern: Pants of Conviction from Aisarra Nightmeadow in Mount Hyjal (needs a quest first).
+  when !knows 1292957
+  buy 273988 "Pattern: Pants of Conviction" npc 264797
+  learn 1292957 "Pants of Conviction"
+
+step Pauldrons of Conviction (300)
+  tip Buy Pattern: Pauldrons of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292963
+  buy 273994 "Pattern: Pauldrons of Conviction" npc 264797
+  learn 1292963 "Pauldrons of Conviction"
+
+step Shroud of Stars (300)
+  tip Quest: Letter of Recommendation: Tailoring, started by the item Letter of Recommendation: Tailoring.
+  when !knows 1277784
+  learn 1277784 "Shroud of Stars"
+
+step Sylvan Crown (300)
+  tip Buy Pattern: Sylvan Crown from Mishta in Silithus. Requires Cenarion Circle - Honored. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 28481
+  buy 22773 "Pattern: Sylvan Crown" npc 15179
+  learn 28481 "Sylvan Crown"
+
+step Sylvan Shoulders (300)
+  tip Buy Pattern: Sylvan Shoulders from Mishta in Silithus. Requires Cenarion Circle - Friendly. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 28482
+  buy 22772 "Pattern: Sylvan Shoulders" npc 15179
+  learn 28482 "Sylvan Shoulders"
+
+step Sylvan Vest (300)
+  tip Buy Pattern: Sylvan Vest from Mishta in Silithus. Requires Cenarion Circle - Revered. Farm it with Polestar's Cenarion Circle reputation guide.
+  when !knows 28480
+  buy 22774 "Pattern: Sylvan Vest" npc 15179
+  learn 28480 "Sylvan Vest"
+
+step Treads of Conviction (300)
+  tip Buy Pattern: Treads of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
+  when !knows 1292960
+  buy 273991 "Pattern: Treads of Conviction" npc 264797
+  learn 1292960 "Treads of Conviction"

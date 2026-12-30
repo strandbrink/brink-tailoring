@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert");
-const { parseSources, classify, render } = require("./build.js");
+const { parseSources, classify, render, source } = require("./build.js");
 
 const DATA = `local s = {}
 do local function fill()
@@ -171,4 +171,28 @@ test("a reputation recipe points to Polestar's guide, when there is one", () => 
 	const needs = f => one({ vendors: [4] }, undefined, { reputation: new Map([[200, `${f} - Honored`]]) });
 	assert.match(needs("Timbermaw Hold"), /Farm it with Polestar's Timbermaw Hold reputation guide\./);
 	assert.doesNotMatch(needs("Barkskin Burrow"), /reputation guide/);
+});
+
+const pack = () => source(list([2385, 10, "Brown Linen Vest"], [103, 75, "Green Bag", 4292], [102, 280, "Rare Thing"]), data(), AREAS);
+
+test("source pack: pack.json matches the guide's id and the tag version", () => {
+	const meta = JSON.parse(pack()["pack.json"]);
+	assert.equal(meta.id, "brink-tailoring");
+	assert.equal(meta.version, "1.0.0");
+	assert.equal(meta.license, "MIT");
+});
+
+test("source guides have the required header and are Alliance only", () => {
+	const files = pack();
+	for (const id of ["trainer", "vendor", "drops"]) {
+		const text = files[`guides/${id}.guide`];
+		assert.match(text, new RegExp(`^guide brink-tailoring/${id}\\ntitle .+\\nfaction Alliance\\n`));
+		assert.match(text, /\nlevels 1-60\nzone Stormwind City\n/);
+	}
+});
+
+test("source steps: knows condition, learn line, vendor buys first", () => {
+	const files = pack();
+	assert.match(files["guides/trainer.guide"], /\nstep Brown Linen Vest \(10\)\n  tip [^\n]+\n  when !knows 2385\n  learn 2385 "Brown Linen Vest"\n/);
+	assert.match(files["guides/vendor.guide"], /\n  buy 4292 "Pattern: Green Bag" npc 40\n  learn 103 "Green Bag"\n/);
 });

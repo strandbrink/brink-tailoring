@@ -183,7 +183,7 @@ end
 `;
 }
 
-function render(list, { recipes, sources }, areas, { reputation = new Map(), vendors = new Map() } = {}) {
+function sort(list, { recipes, sources }, areas, { reputation = new Map(), vendors = new Map() } = {}) {
 	const unknown = [], byGuide = new Map(GUIDES.map(g => [g.key, []]));
 	const listed = new Set(list.map(r => r.id));
 	for (const r of list.filter(isRecipe).sort((a, b) => a.skill - b.skill || a.name.localeCompare(b.name))) {
@@ -201,6 +201,12 @@ function render(list, { recipes, sources }, areas, { reputation = new Map(), ven
 		else unknown.push(`- ${r.id} ${r.name} (skill ${r.skill}): ${source ? "no source an Alliance character can use" : "no known source"}${needs ? ` (requires ${needs})` : ""}`);
 	}
 	for (const id of recipes.keys()) if (!listed.has(id)) unknown.push(`- ${id}: has a source, but is not in the recipe list`);
+
+	return { byGuide, unknown };
+}
+
+function render(list, { recipes, sources }, areas, { reputation, vendors } = {}) {
+	const { byGuide, unknown } = sort(list, { recipes, sources }, areas, { reputation, vendors });
 
 	const toc = `## Interface: 16001
 ## Title: Polestar Community: Tailoring Missing Recipes
@@ -230,7 +236,37 @@ Polestar.RegisterPack({ addon = ADDON, id = "${PACK}", format = 5, title = "Tail
 	};
 }
 
-module.exports = { parseLua, parseSources, classify, render };
+// The same guides as Polestar's source format, which polestar.guide builds.
+// Its compiler fills in trainers and coordinates from its own data.
+const CITIES = [1453, 1455, 1457];
+
+function source(list, data, areas, extra) {
+	const { byGuide } = sort(list, data, areas, extra);
+	const files = {
+		"pack.json": JSON.stringify({
+			id: PACK, title: "Tailoring Missing Recipes (Alliance)", author: "Brink", version: VERSION, license: "MIT",
+			website: "https://github.com/strandbrink/brink-tailoring",
+			source: "What's Training recipe sources (MIT) and Wowhead Forever",
+		}, null, "\t") + "\n",
+	};
+	for (const guide of GUIDES.filter(g => byGuide.get(g.key).length)) {
+		const steps = byGuide.get(guide.key).map(e => {
+			const goals = [`learn ${e.id} ${JSON.stringify(e.name)}`];
+			if (e.sold && e.item) {
+				const seller = e.candidates.find(c => CITIES.includes(c.map)) || e.candidates[0];
+				goals.unshift(`buy ${e.item} ${JSON.stringify("Pattern: " + e.name)}${seller ? " npc " + seller.npc : ""}`);
+			}
+			return [`step ${e.name} (${e.skill})`, `  tip ${e.note}`, `  when !knows ${e.id}`, ...goals.map(g => "  " + g)].join("\n");
+		});
+		files[`guides/${guide.id}.guide`] = [
+			`guide ${PACK}/${guide.id}`, `title ${guide.title}`, "faction Alliance", "category Professions", "kind collectible",
+			"keywords tailoring, recipe, pattern", "levels 1-60", "zone Stormwind City", "",
+		].join("\n") + "\n" + steps.join("\n\n") + "\n";
+	}
+	return files;
+}
+
+module.exports = { parseLua, parseSources, classify, render, source };
 
 if (require.main === module) {
 	const read = f => fs.readFileSync(f, "utf8");
@@ -250,7 +286,14 @@ if (require.main === module) {
 		reputation: pairs("reputation.tsv"),
 		vendors: new Map([...pairs("vendors.tsv")].map(([spell, npc]) => [spell, Number(npc)])),
 	};
-	const out = render(list, parseSources(read(`${WT}/Tailoring.lua`), read(`${WT}/Data.lua`)), areas, extra);
+	const data = parseSources(read(`${WT}/Tailoring.lua`), read(`${WT}/Data.lua`));
+	const out = render(list, data, areas, extra);
+	const license = read(path.join(__dirname, "LICENSE")) + "\n" + read(path.join(__dirname, "THIRD_PARTY.md"));
+	const packFiles = { ...source(list, data, areas, extra), LICENSE: license, "README.md": read(path.join(__dirname, "README.md")) };
+	for (const [name, body] of Object.entries(packFiles)) {
+		fs.mkdirSync(path.dirname(path.join(__dirname, "pack", name)), { recursive: true });
+		fs.writeFileSync(path.join(__dirname, "pack", name), body);
+	}
 	const dist = path.join(__dirname, "dist", FOLDER);
 	fs.mkdirSync(dist, { recursive: true });
 	for (const [name, body] of Object.entries(out.files)) fs.writeFileSync(path.join(dist, name), body);
