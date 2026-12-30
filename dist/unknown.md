@@ -1,0 +1,33 @@
+# Tailoring recipes left out
+
+- 2963 Bolt of Linen Cloth (skill 25): no known source
+- 3915 Brown Linen Shirt (skill 35): no known source
+- 2387 Linen Cloak (skill 35): no known source
+- 12044 Simple Linen Pants (skill 40): no known source
+- 1301532 Cloudy Stormsewn Cowl (skill 175): no source an Alliance character can use (requires Earthen Ring - Friendly)
+- 1301533 Cloudy Stormsewn Epaulets (skill 175): no source an Alliance character can use (requires Earthen Ring - Friendly)
+- 435827 Hyperconductive Arcano-Filament (skill 200): no known source
+- 435610 Gneuro-Linked Arcano-Filament Monocle (skill 225): no known source
+- 1227723 Crusader's Knapsack (skill 250): no known source
+- 446193 Fractured Mind Pauldrons (skill 250): no known source
+- 44950 Green Winter Clothes (skill 250): no source an Alliance character can use
+- 446194 Mantle of Insanity (skill 250): no known source
+- 446195 Shoulderpads of the Deranged (skill 250): no known source
+- 1224609 Scarlet Augur's Vestments (skill 280): no known source
+- 26086 Felcloth Bag (skill 285): no known source
+- 22813 Gordok Ogre Suit (skill 285): no known source
+- 1227724 Crimson Dawnwoven Bag (skill 290): no known source
+- 24093 Bloodvine Boots (skill 300): no known source (requires Zandalar Tribe - Friendly)
+- 24092 Bloodvine Leggings (skill 300): no known source (requires Zandalar Tribe - Honored)
+- 24091 Bloodvine Vest (skill 300): no known source (requires Zandalar Tribe - Revered)
+- 26087 Core Felcloth Bag (skill 300): no known source
+- 22759 Flarecore Wraps (skill 300): no known source
+- 28208 Glacial Cloak (skill 300): no known source
+- 28205 Glacial Gloves (skill 300): no known source
+- 28207 Glacial Vest (skill 300): no known source
+- 28209 Glacial Wrists (skill 300): no known source
+- 12062: has a source, but is not in the recipe list
+- 12063: has a source, but is not in the recipe list
+- 12083: has a source, but is not in the recipe list
+- 12087: has a source, but is not in the recipe list
+- 12090: has a source, but is not in the recipe list
