@@ -1,2 +1,2 @@
 local ADDON = ...
-Polestar.RegisterPack({ addon = ADDON, id = "brink-tailoring", format = 5, title = "Tailoring Missing Recipes", author = "Brink", version = "1.0.0", license = "MIT", source = "What's Training recipe sources (MIT) and Wowhead Forever" })
+Polestar.RegisterPack({ addon = ADDON, id = "brink-tailoring", format = 5, title = "Tailoring Missing Recipes", author = "Brink", version = "1.0.1", license = "MIT", source = "What's Training recipe sources (MIT) and Wowhead Forever" })

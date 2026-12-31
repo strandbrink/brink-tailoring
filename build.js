@@ -5,7 +5,7 @@ const path = require("node:path");
 
 const PACK = "brink-tailoring";
 const FOLDER = "PolestarPack_TailoringMissingRecipes";
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const WT = "C:/wow/World of Warcraft/_forever_/Interface/AddOns/WhatsTraining_RecipeSources/Camelot";
 const GUIDES = [
 	{ key: "trainer", id: "trainer", title: "Tailoring missing: Trainer" },
