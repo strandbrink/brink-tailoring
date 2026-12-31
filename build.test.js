@@ -196,3 +196,8 @@ test("source steps: knows condition, learn line, vendor buys first", () => {
 	assert.match(files["guides/trainer.guide"], /\nstep Brown Linen Vest \(10\)\n  tip [^\n]+\n  when !knows 2385\n  learn 2385 "Brown Linen Vest"\n/);
 	assert.match(files["guides/vendor.guide"], /\n  buy 4292 "Pattern: Green Bag" npc 40\n  learn 103 "Green Bag"\n/);
 });
+
+test("source steps: a named seller sets the step's zone to the seller's map", () => {
+	const text = pack()["guides/vendor.guide"];
+	assert.match(text, /\n  zone map 1429\n(  [^\n]+\n)*?  buy 4292 /);
+});

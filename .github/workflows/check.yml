@@ -39,6 +39,9 @@ jobs:
           npm link
           cargo build --release --locked --manifest-path rust/Cargo.toml -p forge
           rust/target/release/forge data build --no-web-xp --no-web-zones --questie "$RUNNER_TEMP/questiedb/QuestieDB"
+          # professions.json (recipe names and items) is not part of `data build`.
+          rust/target/release/forge data sources --only builders
+          rust/target/release/forge data professions
           echo "$RUNNER_TEMP/polestar/rust/target/release" >> "$GITHUB_PATH"
       - name: Lint
         working-directory: pack

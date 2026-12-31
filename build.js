@@ -251,12 +251,14 @@ function source(list, data, areas, extra) {
 	};
 	for (const guide of GUIDES.filter(g => byGuide.get(g.key).length)) {
 		const steps = byGuide.get(guide.key).map(e => {
-			const goals = [`learn ${e.id} ${JSON.stringify(e.name)}`];
+			const goals = [`learn ${e.id} ${JSON.stringify(e.name)}`], directives = [];
 			if (e.sold && e.item) {
 				const seller = e.candidates.find(c => CITIES.includes(c.map)) || e.candidates[0];
+				// The arrow leads to the seller, so the step is in the seller's zone.
+				if (seller) directives.push(`zone map ${seller.map}`);
 				goals.unshift(`buy ${e.item} ${JSON.stringify("Pattern: " + e.name)}${seller ? " npc " + seller.npc : ""}`);
 			}
-			return [`step ${e.name} (${e.skill})`, `  tip ${e.note}`, `  when !knows ${e.id}`, ...goals.map(g => "  " + g)].join("\n");
+			return [`step ${e.name} (${e.skill})`, `  tip ${e.note}`, `  when !knows ${e.id}`, ...[...directives, ...goals].map(g => "  " + g)].join("\n");
 		});
 		files[`guides/${guide.id}.guide`] = [
 			`guide ${PACK}/${guide.id}`, `title ${guide.title}`, "faction Alliance", "category Professions", "kind collectible",
