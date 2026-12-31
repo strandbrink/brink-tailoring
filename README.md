@@ -21,8 +21,11 @@ learned yet, and where to get each one.
 
 - Recipes without a known source are left out: see [dist/unknown.md](dist/unknown.md).
 - Not every NPC position could be confirmed by a second source.
-- The addon is written directly in Polestar's addon format and has not been run
-  through Polestar's lint or playtest tools.
+- The source guides in `pack/` pass Polestar's lint and playtest on GitHub.
+  That lint run cannot check the recipe names and spell ids, because it lacks
+  Polestar's profession data.
+- The ready-made addon in `dist/` is written directly in Polestar's addon format
+  and is not covered by those checks.
 
 Found a mistake? Please [open an issue](https://github.com/strandbrink/brink-tailoring/issues).
 
