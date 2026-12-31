@@ -896,6 +896,11 @@ step Mooncloth Robe (275)
   buy 18487 "Pattern: Mooncloth Robe"
   learn 22902 "Mooncloth Robe"
 
+step Gordok Ogre Suit (285)
+  tip Quest: The Gordok Ogre Suit, from Knot Thimblejack in Dire Maul. From Classic data, not confirmed in Forever.
+  when !knows 22813
+  learn 22813 "Gordok Ogre Suit"
+
 step Mooncloth Boots (285)
   tip Quest: Sacred Cloth from Meilosh in Felwood.
   when !knows 19435
@@ -956,6 +961,21 @@ step Venomspew Footpads (295)
   zone map 1451
   buy 275582 "Pattern: Venomspew Footpads" npc 15179
   learn 1297122 "Venomspew Footpads"
+
+step Bloodvine Boots (300)
+  tip Sold by Rin'wosho the Trader on Yojamba Isle, Stranglethorn Vale. From Classic data, not confirmed in Forever. Requires Zandalar Tribe - Friendly. Farm it with Polestar's Zandalar Tribe reputation guide.
+  when !knows 24093
+  learn 24093 "Bloodvine Boots"
+
+step Bloodvine Leggings (300)
+  tip Sold by Rin'wosho the Trader on Yojamba Isle, Stranglethorn Vale. From Classic data, not confirmed in Forever. Requires Zandalar Tribe - Honored. Farm it with Polestar's Zandalar Tribe reputation guide.
+  when !knows 24092
+  learn 24092 "Bloodvine Leggings"
+
+step Bloodvine Vest (300)
+  tip Sold by Rin'wosho the Trader on Yojamba Isle, Stranglethorn Vale. From Classic data, not confirmed in Forever. Requires Zandalar Tribe - Revered. Farm it with Polestar's Zandalar Tribe reputation guide.
+  when !knows 24091
+  learn 24091 "Bloodvine Vest"
 
 step Boots of Conviction (300)
   tip Buy Pattern: Boots of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).
@@ -1022,6 +1042,26 @@ step Gaea's Embrace (300)
   zone map 1451
   buy 22683 "Pattern: Gaea's Embrace" npc 15179
   learn 28210 "Gaea's Embrace"
+
+step Glacial Cloak (300)
+  tip Sold by Master Craftsman Omarion in Eastern Plaguelands. From Classic data, not confirmed in Forever.
+  when !knows 28208
+  learn 28208 "Glacial Cloak"
+
+step Glacial Gloves (300)
+  tip Sold by Master Craftsman Omarion in Eastern Plaguelands. From Classic data, not confirmed in Forever.
+  when !knows 28205
+  learn 28205 "Glacial Gloves"
+
+step Glacial Vest (300)
+  tip Sold by Master Craftsman Omarion in Eastern Plaguelands. From Classic data, not confirmed in Forever.
+  when !knows 28207
+  learn 28207 "Glacial Vest"
+
+step Glacial Wrists (300)
+  tip Sold by Master Craftsman Omarion in Eastern Plaguelands. From Classic data, not confirmed in Forever.
+  when !knows 28209
+  learn 28209 "Glacial Wrists"
 
 step Gloves of Conviction (300)
   tip Buy Pattern: Gloves of Conviction from Aisarra Nightmeadow in Mount Hyjal (may need a quest first).

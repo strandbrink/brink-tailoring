@@ -201,3 +201,10 @@ test("source steps: a named seller sets the step's zone to the seller's map", ()
 	const text = pack()["guides/vendor.guide"];
 	assert.match(text, /\n  zone map 1429\n(  [^\n]+\n)*?  buy 4292 /);
 });
+
+test("a hand-checked source puts a recipe without data into its guide, with no arrow target", () => {
+	const manual = new Map([[100, ["drop", "Boss drop: Molten Core."]]]);
+	const files = source(list([100, 5, "Horde Thing"]), data(), AREAS, { manual });
+	assert.match(files["guides/drops.guide"], /\n  tip Boss drop: Molten Core\.\n  when !knows 100\n  learn 100 "Horde Thing"\n/);
+	assert.match(render(list([100, 5, "Horde Thing"]), data(), AREAS, { manual }).files["Guides.lua"], /Boss drop: Molten Core\./);
+});

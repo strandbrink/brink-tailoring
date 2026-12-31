@@ -183,7 +183,7 @@ end
 `;
 }
 
-function sort(list, { recipes, sources }, areas, { reputation = new Map(), vendors = new Map() } = {}) {
+function sort(list, { recipes, sources }, areas, { reputation = new Map(), vendors = new Map(), manual = new Map() } = {}) {
 	const unknown = [], byGuide = new Map(GUIDES.map(g => [g.key, []]));
 	const listed = new Set(list.map(r => r.id));
 	for (const r of list.filter(isRecipe).sort((a, b) => a.skill - b.skill || a.name.localeCompare(b.name))) {
@@ -192,6 +192,11 @@ function sort(list, { recipes, sources }, areas, { reputation = new Map(), vendo
 		// A vendor only Wowhead names, for a recipe What's Training has no source for.
 		const seller = !found?.guide && vendors.has(r.id) && [...sources].find(([, x]) => x.kind === "npc" && x.id === vendors.get(r.id));
 		if (seller) found = classify({ vendors: [seller[0]], maybeGated: true }, sources, r.item ? r.name : null, areas);
+		// A source looked up by hand, for a recipe neither file places. No NPC, so no arrow.
+		if (!found?.guide && manual.has(r.id)) {
+			const [guide, note] = manual.get(r.id);
+			found = { guide, note, candidates: [], sold: false };
+		}
 		const needs = reputation.get(r.id);
 		if (found?.guide && needs) {
 			const faction = needs.split(" - ")[0];
@@ -205,8 +210,8 @@ function sort(list, { recipes, sources }, areas, { reputation = new Map(), vendo
 	return { byGuide, unknown };
 }
 
-function render(list, { recipes, sources }, areas, { reputation, vendors } = {}) {
-	const { byGuide, unknown } = sort(list, { recipes, sources }, areas, { reputation, vendors });
+function render(list, { recipes, sources }, areas, { reputation, vendors, manual } = {}) {
+	const { byGuide, unknown } = sort(list, { recipes, sources }, areas, { reputation, vendors, manual });
 
 	const toc = `## Interface: 16001
 ## Title: Polestar Community: Tailoring Missing Recipes
@@ -286,6 +291,7 @@ if (require.main === module) {
 	}));
 	const extra = {
 		reputation: pairs("reputation.tsv"),
+		manual: new Map(read(path.join(__dirname, "data", "manual.tsv")).split(/\r?\n/).filter(Boolean).map(l => l.split("\t")).map(([spell, guide, note]) => [Number(spell), [guide, note]])),
 		vendors: new Map([...pairs("vendors.tsv")].map(([spell, npc]) => [spell, Number(npc)])),
 	};
 	const data = parseSources(read(`${WT}/Tailoring.lua`), read(`${WT}/Data.lua`));

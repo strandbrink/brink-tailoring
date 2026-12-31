@@ -677,6 +677,11 @@ step Cloak of Earth and Sky (300)
   when !knows 1306544
   learn 1306544 "Cloak of Earth and Sky"
 
+step Core Felcloth Bag (300)
+  tip From Classic data, not confirmed in Forever. Boss drop: Molten Core bosses or Lord Kazzak.
+  when !knows 26087
+  learn 26087 "Core Felcloth Bag"
+
 step Fel Cape (300)
   tip Drops from: Druid of the Claw in Hyjal Summit, Frost Elemental in The Barrow Deeps.
   when !knows 1306543
@@ -686,6 +691,11 @@ step Felblood Soul Bag (300)
   tip Drops from: Legashi Spiritcaller in The Barrow Deeps.
   when !knows 1306545
   learn 1306545 "Felblood Soul Bag"
+
+step Flarecore Wraps (300)
+  tip From Classic data, not confirmed in Forever. Boss drop: Molten Core.
+  when !knows 22759
+  learn 22759 "Flarecore Wraps"
 
 step Loom (300)
   tip Boss drop: Baroness Anastari in Stratholme.
