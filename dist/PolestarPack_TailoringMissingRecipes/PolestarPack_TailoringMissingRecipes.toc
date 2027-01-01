@@ -2,7 +2,7 @@
 ## Title: Polestar Community: Tailoring Missing Recipes
 ## Notes: Community addon for Polestar by Brink
 ## Author: Brink
-## Version: 1.0.1
+## Version: 1.0.2
 ## Category: Polestar
 ## Group: Polestar
 ## Dependencies: Polestar

@@ -178,7 +178,7 @@ const pack = () => source(list([2385, 10, "Brown Linen Vest"], [103, 75, "Green 
 test("source pack: pack.json matches the guide's id and the tag version", () => {
 	const meta = JSON.parse(pack()["pack.json"]);
 	assert.equal(meta.id, "brink-tailoring");
-	assert.equal(meta.version, "1.0.1");
+	assert.equal(meta.version, "1.0.2");
 	assert.equal(meta.license, "MIT");
 });
 
